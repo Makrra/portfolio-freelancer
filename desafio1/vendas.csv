@@ -1,0 +1,1001 @@
+id_venda,data,produto,categoria,quantidade,preco_unitario,total_venda,vendedor,regiao
+1,2025-03-13,Cristal de Quartzo Lunar,Cristais Estelares,5,88.71,443.55,Astro Mendes,Sudeste
+2,2025-01-16,Geleia de Meteorito (200g),Comidas Exóticas,10,30.3,303.0,Zara Kowalski,Sul
+3,2025-04-12,Essência de Quasar,Poções Nebulares,10,83.95,839.5,Astro Mendes,Norte
+4,2025-01-04,Atlas das Constelações Ocultas,Mapas Astrais,8,133.95,1071.6,Orion Figueiredo,Centro-Oeste
+5,2025-06-22,Relógio de Dobra Temporal,Tecnologia Alienígena,3,883.97,2651.91,Zara Kowalski,Sudeste
+6,2025-11-06,Mapa da Via Láctea Personalizado,Mapas Astrais,6,64.52,387.12,Luna Takahashi,Sudeste
+7,2025-07-13,Mapa do Universo Observável,Mapas Astrais,2,383.48,766.96,Zara Kowalski,Norte
+8,2025-12-27,Scanner de DNA Cósmico,Tecnologia Alienígena,6,808.55,4851.3,Zara Kowalski,Sudeste
+9,2025-02-21,Extrato de Pulsar,Poções Nebulares,2,43.02,86.04,Cosmo Barbosa,Nordeste
+10,2025-04-18,Carta Astral Holográfica,Mapas Astrais,3,220.21,660.63,Astro Mendes,Nordeste
+11,2025-05-06,Rubi de Supernova,Cristais Estelares,3,308.93,926.79,Orion Figueiredo,Centro-Oeste
+12,2025-06-16,Carta Astral Holográfica,Mapas Astrais,9,215.26,1937.34,Zara Kowalski,Sul
+13,2025-04-19,Obsidiana do Buraco Negro,Cristais Estelares,7,197.93,1385.51,Nova Pereira,Nordeste
+14,2025-11-26,Soro de Buraco de Minhoca,Poções Nebulares,7,121.26,848.82,Cosmo Barbosa,Sul
+15,2025-10-03,Óculos de Visão Infraestelar,Tecnologia Alienígena,4,359.93,1439.72,Luna Takahashi,Norte
+16,2025-03-12,Mapa do Universo Observável,Mapas Astrais,7,351.4,2459.8,Nova Pereira,Centro-Oeste
+17,2025-03-23,Cristal de Quartzo Lunar,Cristais Estelares,2,87.47,174.94,Astro Mendes,Centro-Oeste
+18,2025-08-28,Geleia de Meteorito (200g),Comidas Exóticas,7,30.12,210.84,Nova Pereira,Nordeste
+19,2025-10-02,Geleia de Meteorito (200g),Comidas Exóticas,2,31.46,62.92,Luna Takahashi,Nordeste
+20,2025-01-02,Obsidiana do Buraco Negro,Cristais Estelares,7,194.65,1362.55,Astro Mendes,Nordeste
+21,2025-11-17,Chá de Flores de Saturno,Comidas Exóticas,9,24.46,220.14,Luna Takahashi,Norte
+22,2025-03-24,Chá de Flores de Saturno,Comidas Exóticas,3,22.64,67.92,Nova Pereira,Norte
+23,2025-02-27,Rubi de Supernova,Cristais Estelares,6,306.88,1841.28,Luna Takahashi,Nordeste
+24,2025-02-10,Poção de Antimatéria (50ml),Poções Nebulares,4,48.68,194.72,Zara Kowalski,Centro-Oeste
+25,2025-09-01,Rubi de Supernova,Cristais Estelares,3,290.68,872.04,Nova Pereira,Sul
+26,2025-04-19,Scanner de DNA Cósmico,Tecnologia Alienígena,10,790.51,7905.1,Nova Pereira,Sul
+27,2025-09-22,Mochila de Gravidade Zero,Tecnologia Alienígena,6,557.63,3345.78,Cosmo Barbosa,Sudeste
+28,2025-10-29,Elixir do Vácuo Cósmico,Poções Nebulares,2,67.55,135.1,Nova Pereira,Sul
+29,2025-11-20,Chá de Flores de Saturno,Comidas Exóticas,1,21.61,21.61,Zara Kowalski,Sul
+30,2025-05-02,Cristal de Quartzo Lunar,Cristais Estelares,6,86.36,518.16,Luna Takahashi,Centro-Oeste
+31,2025-10-20,Essência de Quasar,Poções Nebulares,3,93.15,279.45,Nova Pereira,Centro-Oeste
+32,2025-02-19,Soro de Buraco de Minhoca,Poções Nebulares,7,109.6,767.2,Astro Mendes,Centro-Oeste
+33,2025-01-28,Mochila de Gravidade Zero,Tecnologia Alienígena,7,560.01,3920.07,Astro Mendes,Sudeste
+34,2025-02-25,Topázio Solar,Cristais Estelares,6,80.15,480.9,Orion Figueiredo,Sul
+35,2025-04-04,Essência de Quasar,Poções Nebulares,8,85.45,683.6,Luna Takahashi,Centro-Oeste
+36,2025-10-09,Poção de Antimatéria (50ml),Poções Nebulares,8,48.2,385.6,Zara Kowalski,Sudeste
+37,2025-05-02,Geleia de Meteorito (200g),Comidas Exóticas,2,32.56,65.12,Orion Figueiredo,Centro-Oeste
+38,2025-01-31,Guia das 88 Constelações,Mapas Astrais,4,48.48,193.92,Orion Figueiredo,Centro-Oeste
+39,2025-08-21,Topázio Solar,Cristais Estelares,5,81.56,407.8,Luna Takahashi,Centro-Oeste
+40,2025-04-22,Mel de Abelhas de Andrômeda,Comidas Exóticas,3,52.84,158.52,Zara Kowalski,Norte
+41,2025-10-27,Geleia de Meteorito (200g),Comidas Exóticas,6,28.66,171.96,Cosmo Barbosa,Norte
+42,2025-02-11,Chá de Flores de Saturno,Comidas Exóticas,1,24.62,24.62,Orion Figueiredo,Sudeste
+43,2025-10-19,Geleia de Meteorito (200g),Comidas Exóticas,4,30.22,120.88,Orion Figueiredo,Norte
+44,2025-12-03,Geleia de Meteorito (200g),Comidas Exóticas,10,28.77,287.7,Nova Pereira,Norte
+45,2025-06-10,Biscoitos de Poeira Estelar,Comidas Exóticas,5,18.53,92.65,Orion Figueiredo,Nordeste
+46,2025-02-07,Atlas das Constelações Ocultas,Mapas Astrais,5,131.4,657.0,Zara Kowalski,Centro-Oeste
+47,2025-04-20,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,2,36.42,72.84,Nova Pereira,Nordeste
+48,2025-07-09,Extrato de Pulsar,Poções Nebulares,2,43.17,86.34,Luna Takahashi,Sul
+49,2025-12-01,Mapa do Universo Observável,Mapas Astrais,5,364.51,1822.55,Nova Pereira,Sudeste
+50,2025-03-10,Biscoitos de Poeira Estelar,Comidas Exóticas,2,20.62,41.24,Luna Takahashi,Sudeste
+51,2025-11-06,Rubi de Supernova,Cristais Estelares,3,297.16,891.48,Orion Figueiredo,Nordeste
+52,2025-01-27,Extrato de Pulsar,Poções Nebulares,9,40.83,367.47,Zara Kowalski,Centro-Oeste
+53,2025-03-08,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,1,459.92,459.92,Astro Mendes,Nordeste
+54,2025-10-15,Soro de Buraco de Minhoca,Poções Nebulares,9,118.26,1064.34,Zara Kowalski,Sudeste
+55,2025-07-09,Ametista das Nebulosas,Cristais Estelares,9,143.22,1288.98,Nova Pereira,Norte
+56,2025-07-06,Soro de Buraco de Minhoca,Poções Nebulares,3,107.1,321.3,Zara Kowalski,Nordeste
+57,2025-10-14,Elixir do Vácuo Cósmico,Poções Nebulares,2,67.71,135.42,Cosmo Barbosa,Norte
+58,2025-04-01,Elixir do Vácuo Cósmico,Poções Nebulares,3,74.01,222.03,Cosmo Barbosa,Sudeste
+59,2025-05-08,Extrato de Pulsar,Poções Nebulares,7,42.71,298.97,Luna Takahashi,Sul
+60,2025-04-24,Topázio Solar,Cristais Estelares,1,80.8,80.8,Orion Figueiredo,Centro-Oeste
+61,2025-12-04,Relógio de Dobra Temporal,Tecnologia Alienígena,4,885.0,3540.0,Orion Figueiredo,Centro-Oeste
+62,2025-05-23,Relógio de Dobra Temporal,Tecnologia Alienígena,2,985.42,1970.84,Luna Takahashi,Norte
+63,2025-03-01,Mapa do Universo Observável,Mapas Astrais,6,381.7,2290.2,Luna Takahashi,Sul
+64,2025-08-11,Biscoitos de Poeira Estelar,Comidas Exóticas,1,18.26,18.26,Luna Takahashi,Nordeste
+65,2025-10-23,Mapa do Universo Observável,Mapas Astrais,9,338.47,3046.23,Orion Figueiredo,Nordeste
+66,2025-10-03,Topázio Solar,Cristais Estelares,1,77.0,77.0,Astro Mendes,Sul
+67,2025-06-19,Mochila de Gravidade Zero,Tecnologia Alienígena,2,599.69,1199.38,Nova Pereira,Nordeste
+68,2025-07-29,Obsidiana do Buraco Negro,Cristais Estelares,9,199.18,1792.62,Luna Takahashi,Centro-Oeste
+69,2025-12-07,Scanner de DNA Cósmico,Tecnologia Alienígena,3,763.45,2290.35,Cosmo Barbosa,Sul
+70,2025-01-01,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,5,38.31,191.55,Luna Takahashi,Nordeste
+71,2025-06-14,Soro de Buraco de Minhoca,Poções Nebulares,10,116.59,1165.9,Cosmo Barbosa,Centro-Oeste
+72,2025-03-28,Atlas das Constelações Ocultas,Mapas Astrais,9,131.71,1185.39,Astro Mendes,Sudeste
+73,2025-05-01,Scanner de DNA Cósmico,Tecnologia Alienígena,10,780.22,7802.2,Astro Mendes,Nordeste
+74,2025-05-06,Elixir do Vácuo Cósmico,Poções Nebulares,3,64.37,193.11,Cosmo Barbosa,Norte
+75,2025-10-22,Topázio Solar,Cristais Estelares,7,81.11,567.77,Orion Figueiredo,Centro-Oeste
+76,2025-12-19,Guia das 88 Constelações,Mapas Astrais,4,43.65,174.6,Zara Kowalski,Sudeste
+77,2025-12-23,Atlas das Constelações Ocultas,Mapas Astrais,3,138.11,414.33,Nova Pereira,Centro-Oeste
+78,2025-03-04,Rubi de Supernova,Cristais Estelares,4,326.18,1304.72,Cosmo Barbosa,Sul
+79,2025-08-15,Mapa do Universo Observável,Mapas Astrais,9,363.66,3272.94,Nova Pereira,Norte
+80,2025-09-01,Mapa do Universo Observável,Mapas Astrais,8,379.49,3035.92,Cosmo Barbosa,Nordeste
+81,2025-05-03,Extrato de Pulsar,Poções Nebulares,9,40.81,367.29,Luna Takahashi,Centro-Oeste
+82,2025-06-13,Obsidiana do Buraco Negro,Cristais Estelares,4,198.05,792.2,Nova Pereira,Sudeste
+83,2025-03-20,Elixir do Vácuo Cósmico,Poções Nebulares,4,68.0,272.0,Astro Mendes,Sul
+84,2025-08-27,Topázio Solar,Cristais Estelares,7,74.87,524.09,Cosmo Barbosa,Sudeste
+85,2025-10-27,Soro de Buraco de Minhoca,Poções Nebulares,7,121.6,851.2,Astro Mendes,Sudeste
+86,2025-06-30,Mel de Abelhas de Andrômeda,Comidas Exóticas,8,51.35,410.8,Luna Takahashi,Centro-Oeste
+87,2025-04-23,Mapa do Universo Observável,Mapas Astrais,9,374.39,3369.51,Cosmo Barbosa,Sul
+88,2025-06-22,Mochila de Gravidade Zero,Tecnologia Alienígena,8,523.94,4191.52,Astro Mendes,Centro-Oeste
+89,2025-10-01,Soro de Buraco de Minhoca,Poções Nebulares,3,122.88,368.64,Zara Kowalski,Centro-Oeste
+90,2025-08-08,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,1,36.48,36.48,Orion Figueiredo,Centro-Oeste
+91,2025-04-19,Poção de Antimatéria (50ml),Poções Nebulares,5,45.31,226.55,Cosmo Barbosa,Nordeste
+92,2025-08-04,Mochila de Gravidade Zero,Tecnologia Alienígena,5,583.48,2917.4,Luna Takahashi,Sudeste
+93,2025-06-29,Mapa da Via Láctea Personalizado,Mapas Astrais,9,57.37,516.33,Orion Figueiredo,Sudeste
+94,2025-01-11,Cristal de Quartzo Lunar,Cristais Estelares,4,88.09,352.36,Nova Pereira,Sul
+95,2025-10-16,Elixir do Vácuo Cósmico,Poções Nebulares,8,70.9,567.2,Orion Figueiredo,Centro-Oeste
+96,2025-02-28,Relógio de Dobra Temporal,Tecnologia Alienígena,3,936.69,2810.07,Orion Figueiredo,Nordeste
+97,2025-10-22,Rubi de Supernova,Cristais Estelares,1,326.69,326.69,Astro Mendes,Centro-Oeste
+98,2025-11-18,Atlas das Constelações Ocultas,Mapas Astrais,2,134.01,268.02,Orion Figueiredo,Sudeste
+99,2025-10-17,Scanner de DNA Cósmico,Tecnologia Alienígena,2,834.16,1668.32,Zara Kowalski,Nordeste
+100,2025-11-28,Mel de Abelhas de Andrômeda,Comidas Exóticas,6,51.86,311.16,Luna Takahashi,Sudeste
+101,2025-07-05,Guia das 88 Constelações,Mapas Astrais,2,45.57,91.14,Astro Mendes,Centro-Oeste
+102,2025-11-30,Soro de Buraco de Minhoca,Poções Nebulares,3,118.73,356.19,Luna Takahashi,Norte
+103,2025-10-31,Mel de Abelhas de Andrômeda,Comidas Exóticas,8,54.83,438.64,Luna Takahashi,Nordeste
+104,2025-05-05,Poção de Antimatéria (50ml),Poções Nebulares,5,48.7,243.5,Cosmo Barbosa,Norte
+105,2025-06-16,Mel de Abelhas de Andrômeda,Comidas Exóticas,6,51.53,309.18,Orion Figueiredo,Centro-Oeste
+106,2025-11-02,Extrato de Pulsar,Poções Nebulares,5,39.94,199.7,Astro Mendes,Nordeste
+107,2025-02-13,Geleia de Meteorito (200g),Comidas Exóticas,9,32.66,293.94,Orion Figueiredo,Centro-Oeste
+108,2025-11-27,Mapa do Universo Observável,Mapas Astrais,4,368.65,1474.6,Astro Mendes,Centro-Oeste
+109,2025-07-27,Mapa da Via Láctea Personalizado,Mapas Astrais,2,59.55,119.1,Astro Mendes,Sul
+110,2025-09-29,Scanner de DNA Cósmico,Tecnologia Alienígena,6,796.37,4778.22,Luna Takahashi,Centro-Oeste
+111,2025-05-19,Biscoitos de Poeira Estelar,Comidas Exóticas,6,19.95,119.7,Luna Takahashi,Nordeste
+112,2025-10-02,Poção de Antimatéria (50ml),Poções Nebulares,4,44.88,179.52,Astro Mendes,Sul
+113,2025-10-29,Elixir do Vácuo Cósmico,Poções Nebulares,8,66.92,535.36,Nova Pereira,Norte
+114,2025-07-04,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,4,457.34,1829.36,Orion Figueiredo,Nordeste
+115,2025-01-28,Rubi de Supernova,Cristais Estelares,3,297.24,891.72,Nova Pereira,Nordeste
+116,2025-10-21,Soro de Buraco de Minhoca,Poções Nebulares,2,121.06,242.12,Luna Takahashi,Centro-Oeste
+117,2025-01-27,Guia das 88 Constelações,Mapas Astrais,6,43.9,263.4,Luna Takahashi,Centro-Oeste
+118,2025-10-23,Cristal de Quartzo Lunar,Cristais Estelares,7,92.04,644.28,Astro Mendes,Sudeste
+119,2025-02-13,Elixir do Vácuo Cósmico,Poções Nebulares,10,73.73,737.3,Orion Figueiredo,Sudeste
+120,2025-11-13,Mel de Abelhas de Andrômeda,Comidas Exóticas,10,56.13,561.3,Orion Figueiredo,Norte
+121,2025-10-29,Guia das 88 Constelações,Mapas Astrais,8,44.66,357.28,Cosmo Barbosa,Nordeste
+122,2025-02-20,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,1,39.47,39.47,Orion Figueiredo,Sul
+123,2025-10-10,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,3,453.45,1360.35,Zara Kowalski,Sul
+124,2025-08-29,Topázio Solar,Cristais Estelares,8,78.9,631.2,Luna Takahashi,Sudeste
+125,2025-08-21,Extrato de Pulsar,Poções Nebulares,5,42.11,210.55,Zara Kowalski,Sul
+126,2025-10-06,Scanner de DNA Cósmico,Tecnologia Alienígena,4,790.74,3162.96,Orion Figueiredo,Sul
+127,2025-06-07,Óculos de Visão Infraestelar,Tecnologia Alienígena,2,325.08,650.16,Nova Pereira,Norte
+128,2025-06-05,Mochila de Gravidade Zero,Tecnologia Alienígena,2,560.15,1120.3,Astro Mendes,Centro-Oeste
+129,2025-02-11,Scanner de DNA Cósmico,Tecnologia Alienígena,9,798.77,7188.93,Nova Pereira,Sudeste
+130,2025-02-16,Carta Astral Holográfica,Mapas Astrais,10,216.27,2162.7,Orion Figueiredo,Norte
+131,2025-03-31,Geleia de Meteorito (200g),Comidas Exóticas,5,30.99,154.95,Cosmo Barbosa,Norte
+132,2025-08-12,Carta Astral Holográfica,Mapas Astrais,3,240.8,722.4,Astro Mendes,Centro-Oeste
+133,2025-06-14,Topázio Solar,Cristais Estelares,6,75.74,454.44,Astro Mendes,Sudeste
+134,2025-05-28,Extrato de Pulsar,Poções Nebulares,7,42.06,294.42,Astro Mendes,Centro-Oeste
+135,2025-05-10,Geleia de Meteorito (200g),Comidas Exóticas,8,28.8,230.4,Luna Takahashi,Sudeste
+136,2025-10-05,Mapa do Universo Observável,Mapas Astrais,1,366.92,366.92,Cosmo Barbosa,Centro-Oeste
+137,2025-09-13,Ametista das Nebulosas,Cristais Estelares,9,150.54,1354.86,Astro Mendes,Centro-Oeste
+138,2025-05-28,Ametista das Nebulosas,Cristais Estelares,5,154.75,773.75,Cosmo Barbosa,Centro-Oeste
+139,2025-12-30,Cristal de Quartzo Lunar,Cristais Estelares,10,96.18,961.8,Orion Figueiredo,Nordeste
+140,2025-04-26,Geleia de Meteorito (200g),Comidas Exóticas,9,30.23,272.07,Zara Kowalski,Centro-Oeste
+141,2025-05-30,Ametista das Nebulosas,Cristais Estelares,8,163.38,1307.04,Nova Pereira,Nordeste
+142,2025-10-10,Guia das 88 Constelações,Mapas Astrais,8,44.3,354.4,Orion Figueiredo,Centro-Oeste
+143,2025-03-11,Essência de Quasar,Poções Nebulares,9,93.45,841.05,Zara Kowalski,Nordeste
+144,2025-01-02,Carta Astral Holográfica,Mapas Astrais,9,216.83,1951.47,Luna Takahashi,Nordeste
+145,2025-08-17,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,8,40.92,327.36,Nova Pereira,Centro-Oeste
+146,2025-07-13,Relógio de Dobra Temporal,Tecnologia Alienígena,9,957.88,8620.92,Cosmo Barbosa,Nordeste
+147,2025-07-30,Elixir do Vácuo Cósmico,Poções Nebulares,10,68.0,680.0,Zara Kowalski,Nordeste
+148,2025-11-30,Guia das 88 Constelações,Mapas Astrais,7,49.31,345.17,Orion Figueiredo,Centro-Oeste
+149,2025-06-19,Ametista das Nebulosas,Cristais Estelares,9,164.11,1476.99,Zara Kowalski,Centro-Oeste
+150,2025-03-15,Rubi de Supernova,Cristais Estelares,8,285.6,2284.8,Cosmo Barbosa,Sul
+151,2025-12-21,Topázio Solar,Cristais Estelares,5,74.96,374.8,Cosmo Barbosa,Sudeste
+152,2025-11-17,Scanner de DNA Cósmico,Tecnologia Alienígena,7,852.63,5968.41,Astro Mendes,Centro-Oeste
+153,2025-11-20,Geleia de Meteorito (200g),Comidas Exóticas,10,28.71,287.1,Astro Mendes,Nordeste
+154,2025-11-21,Poção de Antimatéria (50ml),Poções Nebulares,7,49.35,345.45,Astro Mendes,Sudeste
+155,2025-01-24,Atlas das Constelações Ocultas,Mapas Astrais,5,140.03,700.15,Luna Takahashi,Sudeste
+156,2025-05-06,Relógio de Dobra Temporal,Tecnologia Alienígena,6,913.04,5478.24,Nova Pereira,Centro-Oeste
+157,2025-11-09,Chá de Flores de Saturno,Comidas Exóticas,3,21.97,65.91,Cosmo Barbosa,Norte
+158,2025-08-25,Soro de Buraco de Minhoca,Poções Nebulares,10,108.8,1088.0,Astro Mendes,Nordeste
+159,2025-08-27,Carta Astral Holográfica,Mapas Astrais,1,237.58,237.58,Luna Takahashi,Norte
+160,2025-10-28,Poção de Antimatéria (50ml),Poções Nebulares,8,49.13,393.04,Luna Takahashi,Centro-Oeste
+161,2025-07-16,Mochila de Gravidade Zero,Tecnologia Alienígena,5,537.96,2689.8,Cosmo Barbosa,Sudeste
+162,2025-06-01,Soro de Buraco de Minhoca,Poções Nebulares,10,112.43,1124.3,Astro Mendes,Nordeste
+163,2025-12-18,Topázio Solar,Cristais Estelares,5,71.25,356.25,Astro Mendes,Sudeste
+164,2025-04-28,Mel de Abelhas de Andrômeda,Comidas Exóticas,5,57.58,287.9,Nova Pereira,Nordeste
+165,2025-12-04,Elixir do Vácuo Cósmico,Poções Nebulares,10,66.66,666.6,Astro Mendes,Sul
+166,2025-01-18,Cristal de Quartzo Lunar,Cristais Estelares,5,96.04,480.2,Nova Pereira,Nordeste
+167,2025-08-01,Poção de Antimatéria (50ml),Poções Nebulares,5,44.96,224.8,Orion Figueiredo,Sul
+168,2025-05-20,Essência de Quasar,Poções Nebulares,6,90.61,543.66,Orion Figueiredo,Nordeste
+169,2025-08-28,Carta Astral Holográfica,Mapas Astrais,6,234.47,1406.82,Zara Kowalski,Sul
+170,2025-07-22,Soro de Buraco de Minhoca,Poções Nebulares,9,112.55,1012.95,Zara Kowalski,Nordeste
+171,2025-12-11,Geleia de Meteorito (200g),Comidas Exóticas,8,30.06,240.48,Luna Takahashi,Norte
+172,2025-08-30,Carta Astral Holográfica,Mapas Astrais,2,230.22,460.44,Zara Kowalski,Norte
+173,2025-02-02,Biscoitos de Poeira Estelar,Comidas Exóticas,10,18.58,185.8,Astro Mendes,Centro-Oeste
+174,2025-01-20,Mochila de Gravidade Zero,Tecnologia Alienígena,2,533.06,1066.12,Luna Takahashi,Centro-Oeste
+175,2025-03-11,Cristal de Quartzo Lunar,Cristais Estelares,4,97.37,389.48,Cosmo Barbosa,Centro-Oeste
+176,2025-03-21,Scanner de DNA Cósmico,Tecnologia Alienígena,7,809.72,5668.04,Cosmo Barbosa,Sudeste
+177,2025-05-24,Mapa do Universo Observável,Mapas Astrais,7,381.69,2671.83,Zara Kowalski,Nordeste
+178,2025-07-05,Soro de Buraco de Minhoca,Poções Nebulares,8,122.37,978.96,Zara Kowalski,Nordeste
+179,2025-04-08,Biscoitos de Poeira Estelar,Comidas Exóticas,1,19.08,19.08,Zara Kowalski,Centro-Oeste
+180,2025-01-26,Ametista das Nebulosas,Cristais Estelares,10,164.24,1642.4,Luna Takahashi,Sul
+181,2025-10-11,Essência de Quasar,Poções Nebulares,4,84.51,338.04,Orion Figueiredo,Norte
+182,2025-11-02,Elixir do Vácuo Cósmico,Poções Nebulares,6,71.97,431.82,Zara Kowalski,Nordeste
+183,2025-03-31,Elixir do Vácuo Cósmico,Poções Nebulares,9,66.66,599.94,Zara Kowalski,Sudeste
+184,2025-05-02,Poção de Antimatéria (50ml),Poções Nebulares,6,48.08,288.48,Nova Pereira,Nordeste
+185,2025-08-04,Ametista das Nebulosas,Cristais Estelares,5,143.58,717.9,Nova Pereira,Sudeste
+186,2025-09-20,Topázio Solar,Cristais Estelares,8,79.9,639.2,Nova Pereira,Sudeste
+187,2025-01-23,Mapa do Universo Observável,Mapas Astrais,4,382.03,1528.12,Astro Mendes,Norte
+188,2025-09-03,Mochila de Gravidade Zero,Tecnologia Alienígena,1,526.56,526.56,Cosmo Barbosa,Centro-Oeste
+189,2025-02-11,Topázio Solar,Cristais Estelares,8,71.98,575.84,Luna Takahashi,Norte
+190,2025-11-21,Poção de Antimatéria (50ml),Poções Nebulares,3,44.61,133.83,Nova Pereira,Norte
+191,2025-08-21,Mochila de Gravidade Zero,Tecnologia Alienígena,10,565.24,5652.4,Nova Pereira,Norte
+192,2025-11-30,Mapa da Via Láctea Personalizado,Mapas Astrais,2,64.57,129.14,Nova Pereira,Sul
+193,2025-08-21,Guia das 88 Constelações,Mapas Astrais,4,45.44,181.76,Cosmo Barbosa,Centro-Oeste
+194,2025-05-11,Obsidiana do Buraco Negro,Cristais Estelares,7,199.28,1394.96,Luna Takahashi,Sul
+195,2025-02-17,Mapa da Via Láctea Personalizado,Mapas Astrais,2,64.38,128.76,Cosmo Barbosa,Sudeste
+196,2025-10-15,Óculos de Visão Infraestelar,Tecnologia Alienígena,9,325.1,2925.9,Nova Pereira,Nordeste
+197,2025-08-05,Topázio Solar,Cristais Estelares,6,80.97,485.82,Astro Mendes,Sudeste
+198,2025-10-23,Scanner de DNA Cósmico,Tecnologia Alienígena,5,782.14,3910.7,Nova Pereira,Sul
+199,2025-06-29,Soro de Buraco de Minhoca,Poções Nebulares,4,120.63,482.52,Nova Pereira,Nordeste
+200,2025-08-08,Obsidiana do Buraco Negro,Cristais Estelares,10,196.69,1966.9,Nova Pereira,Norte
+201,2025-12-03,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,1,39.47,39.47,Astro Mendes,Nordeste
+202,2025-06-08,Ametista das Nebulosas,Cristais Estelares,5,158.21,791.05,Luna Takahashi,Nordeste
+203,2025-07-25,Ametista das Nebulosas,Cristais Estelares,3,155.14,465.42,Zara Kowalski,Sul
+204,2025-08-03,Cristal de Quartzo Lunar,Cristais Estelares,9,88.31,794.79,Cosmo Barbosa,Nordeste
+205,2025-10-18,Extrato de Pulsar,Poções Nebulares,5,42.22,211.1,Nova Pereira,Sudeste
+206,2025-01-26,Ametista das Nebulosas,Cristais Estelares,3,159.37,478.11,Astro Mendes,Sudeste
+207,2025-08-15,Mochila de Gravidade Zero,Tecnologia Alienígena,7,561.54,3930.78,Cosmo Barbosa,Nordeste
+208,2025-02-26,Essência de Quasar,Poções Nebulares,2,88.16,176.32,Luna Takahashi,Norte
+209,2025-07-22,Mapa do Universo Observável,Mapas Astrais,5,334.79,1673.95,Nova Pereira,Sudeste
+210,2025-03-12,Ametista das Nebulosas,Cristais Estelares,5,163.66,818.3,Luna Takahashi,Nordeste
+211,2025-08-09,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,1,471.22,471.22,Orion Figueiredo,Sul
+212,2025-12-09,Mapa do Universo Observável,Mapas Astrais,4,358.66,1434.64,Luna Takahashi,Sudeste
+213,2025-02-09,Mapa da Via Láctea Personalizado,Mapas Astrais,7,57.07,399.49,Luna Takahashi,Norte
+214,2025-08-02,Mapa do Universo Observável,Mapas Astrais,7,369.64,2587.48,Luna Takahashi,Sudeste
+215,2025-11-13,Mapa da Via Láctea Personalizado,Mapas Astrais,6,58.45,350.7,Cosmo Barbosa,Nordeste
+216,2025-10-29,Topázio Solar,Cristais Estelares,2,73.89,147.78,Cosmo Barbosa,Norte
+217,2025-04-24,Topázio Solar,Cristais Estelares,5,79.53,397.65,Luna Takahashi,Sul
+218,2025-04-10,Rubi de Supernova,Cristais Estelares,2,308.77,617.54,Luna Takahashi,Nordeste
+219,2025-04-12,Elixir do Vácuo Cósmico,Poções Nebulares,2,65.61,131.22,Orion Figueiredo,Norte
+220,2025-11-18,Poção de Antimatéria (50ml),Poções Nebulares,3,49.17,147.51,Cosmo Barbosa,Centro-Oeste
+221,2025-10-17,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,8,39.88,319.04,Astro Mendes,Norte
+222,2025-08-29,Relógio de Dobra Temporal,Tecnologia Alienígena,3,914.27,2742.81,Cosmo Barbosa,Nordeste
+223,2025-02-07,Scanner de DNA Cósmico,Tecnologia Alienígena,1,782.18,782.18,Luna Takahashi,Centro-Oeste
+224,2025-05-27,Mapa da Via Láctea Personalizado,Mapas Astrais,1,60.22,60.22,Zara Kowalski,Sudeste
+225,2025-10-25,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,9,38.19,343.71,Nova Pereira,Sudeste
+226,2025-09-01,Mapa do Universo Observável,Mapas Astrais,4,349.28,1397.12,Nova Pereira,Sul
+227,2025-06-25,Topázio Solar,Cristais Estelares,2,80.27,160.54,Astro Mendes,Sudeste
+228,2025-08-13,Chá de Flores de Saturno,Comidas Exóticas,1,22.21,22.21,Cosmo Barbosa,Norte
+229,2025-05-25,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,3,38.07,114.21,Cosmo Barbosa,Centro-Oeste
+230,2025-11-28,Scanner de DNA Cósmico,Tecnologia Alienígena,1,833.34,833.34,Luna Takahashi,Sudeste
+231,2025-05-26,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,9,483.7,4353.3,Luna Takahashi,Norte
+232,2025-03-14,Extrato de Pulsar,Poções Nebulares,2,41.39,82.78,Luna Takahashi,Nordeste
+233,2025-02-13,Atlas das Constelações Ocultas,Mapas Astrais,10,136.27,1362.7,Luna Takahashi,Norte
+234,2025-12-17,Carta Astral Holográfica,Mapas Astrais,3,230.06,690.18,Nova Pereira,Sudeste
+235,2025-06-08,Mapa do Universo Observável,Mapas Astrais,6,333.36,2000.16,Orion Figueiredo,Sul
+236,2025-03-12,Mochila de Gravidade Zero,Tecnologia Alienígena,4,540.21,2160.84,Orion Figueiredo,Sudeste
+237,2025-09-27,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,9,490.08,4410.72,Zara Kowalski,Nordeste
+238,2025-03-25,Chá de Flores de Saturno,Comidas Exóticas,10,22.65,226.5,Orion Figueiredo,Norte
+239,2025-12-13,Soro de Buraco de Minhoca,Poções Nebulares,1,113.3,113.3,Astro Mendes,Sul
+240,2025-08-18,Mapa do Universo Observável,Mapas Astrais,5,371.89,1859.45,Orion Figueiredo,Norte
+241,2025-04-10,Extrato de Pulsar,Poções Nebulares,8,43.32,346.56,Luna Takahashi,Norte
+242,2025-09-15,Guia das 88 Constelações,Mapas Astrais,5,47.9,239.5,Nova Pereira,Centro-Oeste
+243,2025-05-09,Elixir do Vácuo Cósmico,Poções Nebulares,10,65.53,655.3,Zara Kowalski,Centro-Oeste
+244,2025-09-22,Scanner de DNA Cósmico,Tecnologia Alienígena,2,824.23,1648.46,Zara Kowalski,Nordeste
+245,2025-09-20,Ametista das Nebulosas,Cristais Estelares,5,152.51,762.55,Orion Figueiredo,Centro-Oeste
+246,2025-01-14,Ametista das Nebulosas,Cristais Estelares,8,162.3,1298.4,Cosmo Barbosa,Sudeste
+247,2025-02-11,Mapa do Universo Observável,Mapas Astrais,6,344.78,2068.68,Luna Takahashi,Sul
+248,2025-11-29,Obsidiana do Buraco Negro,Cristais Estelares,2,215.07,430.14,Luna Takahashi,Sul
+249,2025-08-30,Poção de Antimatéria (50ml),Poções Nebulares,5,48.94,244.7,Astro Mendes,Sul
+250,2025-02-10,Guia das 88 Constelações,Mapas Astrais,10,42.69,426.9,Zara Kowalski,Nordeste
+251,2025-11-08,Elixir do Vácuo Cósmico,Poções Nebulares,9,73.64,662.76,Nova Pereira,Centro-Oeste
+252,2025-01-25,Obsidiana do Buraco Negro,Cristais Estelares,4,198.94,795.76,Orion Figueiredo,Centro-Oeste
+253,2025-09-13,Mel de Abelhas de Andrômeda,Comidas Exóticas,2,52.2,104.4,Nova Pereira,Norte
+254,2025-03-15,Rubi de Supernova,Cristais Estelares,10,295.79,2957.9,Luna Takahashi,Centro-Oeste
+255,2025-08-02,Rubi de Supernova,Cristais Estelares,6,295.73,1774.38,Orion Figueiredo,Sudeste
+256,2025-10-06,Biscoitos de Poeira Estelar,Comidas Exóticas,2,20.66,41.32,Nova Pereira,Norte
+257,2025-01-23,Geleia de Meteorito (200g),Comidas Exóticas,7,32.32,226.24,Astro Mendes,Centro-Oeste
+258,2025-02-04,Relógio de Dobra Temporal,Tecnologia Alienígena,1,903.11,903.11,Luna Takahashi,Sul
+259,2025-06-30,Rubi de Supernova,Cristais Estelares,6,290.91,1745.46,Nova Pereira,Nordeste
+260,2025-03-11,Soro de Buraco de Minhoca,Poções Nebulares,8,117.01,936.08,Zara Kowalski,Centro-Oeste
+261,2025-04-13,Obsidiana do Buraco Negro,Cristais Estelares,4,191.22,764.88,Zara Kowalski,Nordeste
+262,2025-10-06,Scanner de DNA Cósmico,Tecnologia Alienígena,7,856.73,5997.11,Cosmo Barbosa,Nordeste
+263,2025-01-25,Ametista das Nebulosas,Cristais Estelares,5,150.43,752.15,Astro Mendes,Nordeste
+264,2025-07-24,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,6,467.05,2802.3,Astro Mendes,Centro-Oeste
+265,2025-09-12,Carta Astral Holográfica,Mapas Astrais,3,224.35,673.05,Luna Takahashi,Norte
+266,2025-11-05,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,7,442.35,3096.45,Orion Figueiredo,Norte
+267,2025-12-05,Relógio de Dobra Temporal,Tecnologia Alienígena,2,865.71,1731.42,Luna Takahashi,Nordeste
+268,2025-08-16,Mapa do Universo Observável,Mapas Astrais,7,341.15,2388.05,Luna Takahashi,Centro-Oeste
+269,2025-05-21,Obsidiana do Buraco Negro,Cristais Estelares,10,219.83,2198.3,Astro Mendes,Sudeste
+270,2025-12-14,Topázio Solar,Cristais Estelares,6,76.92,461.52,Orion Figueiredo,Sudeste
+271,2025-02-04,Essência de Quasar,Poções Nebulares,8,84.06,672.48,Orion Figueiredo,Nordeste
+272,2025-03-20,Mochila de Gravidade Zero,Tecnologia Alienígena,10,524.22,5242.2,Astro Mendes,Centro-Oeste
+273,2025-10-21,Relógio de Dobra Temporal,Tecnologia Alienígena,8,957.91,7663.28,Orion Figueiredo,Norte
+274,2025-05-08,Mochila de Gravidade Zero,Tecnologia Alienígena,6,575.04,3450.24,Zara Kowalski,Sudeste
+275,2025-10-15,Soro de Buraco de Minhoca,Poções Nebulares,9,112.9,1016.1,Zara Kowalski,Nordeste
+276,2025-05-27,Mochila de Gravidade Zero,Tecnologia Alienígena,4,603.6,2414.4,Astro Mendes,Centro-Oeste
+277,2025-08-20,Poção de Antimatéria (50ml),Poções Nebulares,3,48.51,145.53,Orion Figueiredo,Centro-Oeste
+278,2025-10-09,Obsidiana do Buraco Negro,Cristais Estelares,6,211.18,1267.08,Nova Pereira,Nordeste
+279,2025-09-18,Óculos de Visão Infraestelar,Tecnologia Alienígena,3,362.41,1087.23,Orion Figueiredo,Sudeste
+280,2025-01-14,Elixir do Vácuo Cósmico,Poções Nebulares,4,72.13,288.52,Luna Takahashi,Norte
+281,2025-10-10,Biscoitos de Poeira Estelar,Comidas Exóticas,8,20.23,161.84,Orion Figueiredo,Norte
+282,2025-09-03,Cristal de Quartzo Lunar,Cristais Estelares,5,90.77,453.85,Nova Pereira,Centro-Oeste
+283,2025-06-12,Mapa do Universo Observável,Mapas Astrais,2,338.98,677.96,Astro Mendes,Sudeste
+284,2025-10-10,Guia das 88 Constelações,Mapas Astrais,9,44.98,404.82,Astro Mendes,Norte
+285,2025-01-29,Elixir do Vácuo Cósmico,Poções Nebulares,7,69.22,484.54,Zara Kowalski,Norte
+286,2025-12-30,Extrato de Pulsar,Poções Nebulares,3,38.87,116.61,Orion Figueiredo,Nordeste
+287,2025-11-22,Biscoitos de Poeira Estelar,Comidas Exóticas,2,18.67,37.34,Nova Pereira,Nordeste
+288,2025-09-15,Extrato de Pulsar,Poções Nebulares,10,41.1,411.0,Astro Mendes,Sul
+289,2025-11-16,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,3,36.98,110.94,Astro Mendes,Norte
+290,2025-01-15,Scanner de DNA Cósmico,Tecnologia Alienígena,1,837.55,837.55,Zara Kowalski,Sudeste
+291,2025-08-02,Biscoitos de Poeira Estelar,Comidas Exóticas,4,20.13,80.52,Nova Pereira,Sudeste
+292,2025-06-04,Mapa do Universo Observável,Mapas Astrais,5,366.1,1830.5,Cosmo Barbosa,Sul
+293,2025-01-31,Carta Astral Holográfica,Mapas Astrais,8,210.45,1683.6,Orion Figueiredo,Centro-Oeste
+294,2025-11-07,Guia das 88 Constelações,Mapas Astrais,8,44.03,352.24,Orion Figueiredo,Nordeste
+295,2025-07-09,Relógio de Dobra Temporal,Tecnologia Alienígena,7,872.56,6107.92,Nova Pereira,Norte
+296,2025-05-17,Obsidiana do Buraco Negro,Cristais Estelares,4,203.89,815.56,Cosmo Barbosa,Sul
+297,2025-07-16,Poção de Antimatéria (50ml),Poções Nebulares,1,44.71,44.71,Nova Pereira,Centro-Oeste
+298,2025-06-10,Elixir do Vácuo Cósmico,Poções Nebulares,6,73.58,441.48,Orion Figueiredo,Sul
+299,2025-06-07,Mapa do Universo Observável,Mapas Astrais,8,358.58,2868.64,Cosmo Barbosa,Sudeste
+300,2025-05-04,Topázio Solar,Cristais Estelares,9,76.29,686.61,Orion Figueiredo,Norte
+301,2025-11-02,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,1,456.31,456.31,Astro Mendes,Centro-Oeste
+302,2025-08-09,Scanner de DNA Cósmico,Tecnologia Alienígena,1,840.12,840.12,Orion Figueiredo,Nordeste
+303,2025-01-27,Mochila de Gravidade Zero,Tecnologia Alienígena,6,525.28,3151.68,Nova Pereira,Norte
+304,2025-07-17,Extrato de Pulsar,Poções Nebulares,9,39.63,356.67,Nova Pereira,Centro-Oeste
+305,2025-03-02,Biscoitos de Poeira Estelar,Comidas Exóticas,10,19.88,198.8,Orion Figueiredo,Sudeste
+306,2025-07-07,Carta Astral Holográfica,Mapas Astrais,6,226.37,1358.22,Orion Figueiredo,Sul
+307,2025-01-24,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,7,38.85,271.95,Zara Kowalski,Sul
+308,2025-11-07,Mochila de Gravidade Zero,Tecnologia Alienígena,9,559.18,5032.62,Nova Pereira,Sul
+309,2025-11-12,Scanner de DNA Cósmico,Tecnologia Alienígena,6,760.01,4560.06,Astro Mendes,Nordeste
+310,2025-09-30,Biscoitos de Poeira Estelar,Comidas Exóticas,9,20.3,182.7,Cosmo Barbosa,Norte
+311,2025-12-11,Mochila de Gravidade Zero,Tecnologia Alienígena,1,551.88,551.88,Zara Kowalski,Centro-Oeste
+312,2025-05-16,Biscoitos de Poeira Estelar,Comidas Exóticas,1,19.65,19.65,Astro Mendes,Norte
+313,2025-03-29,Chá de Flores de Saturno,Comidas Exóticas,1,23.34,23.34,Nova Pereira,Norte
+314,2025-12-25,Atlas das Constelações Ocultas,Mapas Astrais,4,123.16,492.64,Zara Kowalski,Sul
+315,2025-07-31,Topázio Solar,Cristais Estelares,6,75.86,455.16,Astro Mendes,Sul
+316,2025-02-01,Mapa do Universo Observável,Mapas Astrais,10,380.72,3807.2,Astro Mendes,Sul
+317,2025-12-06,Chá de Flores de Saturno,Comidas Exóticas,9,22.47,202.23,Cosmo Barbosa,Norte
+318,2025-09-30,Carta Astral Holográfica,Mapas Astrais,3,223.15,669.45,Luna Takahashi,Norte
+319,2025-05-07,Relógio de Dobra Temporal,Tecnologia Alienígena,10,920.26,9202.6,Luna Takahashi,Norte
+320,2025-12-27,Óculos de Visão Infraestelar,Tecnologia Alienígena,5,361.26,1806.3,Orion Figueiredo,Centro-Oeste
+321,2025-05-21,Mochila de Gravidade Zero,Tecnologia Alienígena,6,567.71,3406.26,Luna Takahashi,Sudeste
+322,2025-07-22,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,7,41.1,287.7,Luna Takahashi,Sul
+323,2025-02-10,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,5,502.81,2514.05,Luna Takahashi,Centro-Oeste
+324,2025-10-03,Mochila de Gravidade Zero,Tecnologia Alienígena,4,538.19,2152.76,Luna Takahashi,Norte
+325,2025-10-28,Óculos de Visão Infraestelar,Tecnologia Alienígena,2,353.36,706.72,Orion Figueiredo,Sul
+326,2025-01-27,Rubi de Supernova,Cristais Estelares,4,313.6,1254.4,Zara Kowalski,Centro-Oeste
+327,2025-03-12,Mochila de Gravidade Zero,Tecnologia Alienígena,2,577.65,1155.3,Zara Kowalski,Norte
+328,2025-04-13,Soro de Buraco de Minhoca,Poções Nebulares,8,114.42,915.36,Luna Takahashi,Nordeste
+329,2025-04-29,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,2,481.9,963.8,Nova Pereira,Sudeste
+330,2025-01-19,Soro de Buraco de Minhoca,Poções Nebulares,3,122.09,366.27,Cosmo Barbosa,Centro-Oeste
+331,2025-10-18,Extrato de Pulsar,Poções Nebulares,1,37.96,37.96,Nova Pereira,Sudeste
+332,2025-10-06,Relógio de Dobra Temporal,Tecnologia Alienígena,8,988.42,7907.36,Nova Pereira,Centro-Oeste
+333,2025-02-27,Essência de Quasar,Poções Nebulares,8,87.2,697.6,Luna Takahashi,Sul
+334,2025-06-22,Carta Astral Holográfica,Mapas Astrais,3,208.51,625.53,Luna Takahashi,Norte
+335,2025-07-27,Elixir do Vácuo Cósmico,Poções Nebulares,10,72.79,727.9,Cosmo Barbosa,Norte
+336,2025-04-05,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,7,483.07,3381.49,Orion Figueiredo,Centro-Oeste
+337,2025-05-01,Óculos de Visão Infraestelar,Tecnologia Alienígena,1,335.31,335.31,Cosmo Barbosa,Nordeste
+338,2025-01-06,Relógio de Dobra Temporal,Tecnologia Alienígena,10,952.48,9524.8,Luna Takahashi,Nordeste
+339,2025-03-23,Poção de Antimatéria (50ml),Poções Nebulares,2,45.89,91.78,Cosmo Barbosa,Norte
+340,2025-04-24,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,5,462.26,2311.3,Orion Figueiredo,Sul
+341,2025-11-07,Atlas das Constelações Ocultas,Mapas Astrais,8,137.02,1096.16,Luna Takahashi,Centro-Oeste
+342,2025-04-22,Mel de Abelhas de Andrômeda,Comidas Exóticas,9,57.8,520.2,Orion Figueiredo,Norte
+343,2025-07-05,Rubi de Supernova,Cristais Estelares,8,308.66,2469.28,Zara Kowalski,Norte
+344,2025-04-14,Cristal de Quartzo Lunar,Cristais Estelares,9,97.58,878.22,Nova Pereira,Norte
+345,2025-08-15,Elixir do Vácuo Cósmico,Poções Nebulares,6,72.78,436.68,Zara Kowalski,Sul
+346,2025-08-17,Mel de Abelhas de Andrômeda,Comidas Exóticas,2,58.58,117.16,Zara Kowalski,Centro-Oeste
+347,2025-01-30,Essência de Quasar,Poções Nebulares,7,89.63,627.41,Nova Pereira,Centro-Oeste
+348,2025-01-02,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,7,454.46,3181.22,Astro Mendes,Sul
+349,2025-12-25,Geleia de Meteorito (200g),Comidas Exóticas,1,30.31,30.31,Zara Kowalski,Norte
+350,2025-07-29,Cristal de Quartzo Lunar,Cristais Estelares,8,85.83,686.64,Orion Figueiredo,Sul
+351,2025-07-13,Carta Astral Holográfica,Mapas Astrais,7,222.78,1559.46,Cosmo Barbosa,Sudeste
+352,2025-10-03,Chá de Flores de Saturno,Comidas Exóticas,6,21.78,130.68,Cosmo Barbosa,Norte
+353,2025-06-02,Elixir do Vácuo Cósmico,Poções Nebulares,1,71.78,71.78,Cosmo Barbosa,Norte
+354,2025-05-07,Mapa do Universo Observável,Mapas Astrais,7,375.62,2629.34,Cosmo Barbosa,Nordeste
+355,2025-02-27,Extrato de Pulsar,Poções Nebulares,4,43.52,174.08,Zara Kowalski,Centro-Oeste
+356,2025-02-21,Geleia de Meteorito (200g),Comidas Exóticas,4,29.33,117.32,Nova Pereira,Sudeste
+357,2025-01-23,Mapa do Universo Observável,Mapas Astrais,1,345.25,345.25,Cosmo Barbosa,Centro-Oeste
+358,2025-01-29,Essência de Quasar,Poções Nebulares,4,93.56,374.24,Orion Figueiredo,Norte
+359,2025-11-03,Óculos de Visão Infraestelar,Tecnologia Alienígena,10,338.27,3382.7,Astro Mendes,Nordeste
+360,2025-09-24,Extrato de Pulsar,Poções Nebulares,3,43.8,131.4,Orion Figueiredo,Centro-Oeste
+361,2025-10-30,Relógio de Dobra Temporal,Tecnologia Alienígena,1,930.05,930.05,Astro Mendes,Sul
+362,2025-06-26,Mapa do Universo Observável,Mapas Astrais,8,334.87,2678.96,Astro Mendes,Centro-Oeste
+363,2025-06-03,Biscoitos de Poeira Estelar,Comidas Exóticas,7,19.11,133.77,Cosmo Barbosa,Sul
+364,2025-06-03,Mel de Abelhas de Andrômeda,Comidas Exóticas,4,58.18,232.72,Astro Mendes,Sul
+365,2025-08-02,Mapa da Via Láctea Personalizado,Mapas Astrais,9,60.61,545.49,Nova Pereira,Norte
+366,2025-06-19,Soro de Buraco de Minhoca,Poções Nebulares,4,110.68,442.72,Astro Mendes,Sudeste
+367,2025-04-08,Carta Astral Holográfica,Mapas Astrais,2,225.65,451.3,Zara Kowalski,Nordeste
+368,2025-02-07,Mapa do Universo Observável,Mapas Astrais,10,334.48,3344.8,Orion Figueiredo,Norte
+369,2025-06-20,Chá de Flores de Saturno,Comidas Exóticas,8,22.08,176.64,Luna Takahashi,Sudeste
+370,2025-09-03,Elixir do Vácuo Cósmico,Poções Nebulares,2,71.69,143.38,Orion Figueiredo,Norte
+371,2025-05-25,Soro de Buraco de Minhoca,Poções Nebulares,4,115.67,462.68,Cosmo Barbosa,Centro-Oeste
+372,2025-09-20,Biscoitos de Poeira Estelar,Comidas Exóticas,5,18.7,93.5,Cosmo Barbosa,Centro-Oeste
+373,2025-07-09,Topázio Solar,Cristais Estelares,6,81.43,488.58,Luna Takahashi,Centro-Oeste
+374,2025-01-09,Rubi de Supernova,Cristais Estelares,4,318.25,1273.0,Luna Takahashi,Norte
+375,2025-04-11,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,7,37.68,263.76,Luna Takahashi,Sul
+376,2025-12-02,Mapa do Universo Observável,Mapas Astrais,4,358.61,1434.44,Astro Mendes,Nordeste
+377,2025-06-30,Mochila de Gravidade Zero,Tecnologia Alienígena,8,559.5,4476.0,Orion Figueiredo,Sul
+378,2025-10-05,Mel de Abelhas de Andrômeda,Comidas Exóticas,3,58.73,176.19,Astro Mendes,Sudeste
+379,2025-12-09,Geleia de Meteorito (200g),Comidas Exóticas,2,32.64,65.28,Zara Kowalski,Sudeste
+380,2025-03-19,Atlas das Constelações Ocultas,Mapas Astrais,4,123.87,495.48,Zara Kowalski,Sul
+381,2025-11-23,Mel de Abelhas de Andrômeda,Comidas Exóticas,6,51.79,310.74,Astro Mendes,Norte
+382,2025-10-10,Guia das 88 Constelações,Mapas Astrais,1,42.7,42.7,Cosmo Barbosa,Sudeste
+383,2025-05-27,Rubi de Supernova,Cristais Estelares,5,309.01,1545.05,Zara Kowalski,Norte
+384,2025-09-26,Atlas das Constelações Ocultas,Mapas Astrais,2,140.31,280.62,Orion Figueiredo,Sul
+385,2025-07-01,Essência de Quasar,Poções Nebulares,9,86.93,782.37,Luna Takahashi,Centro-Oeste
+386,2025-05-05,Obsidiana do Buraco Negro,Cristais Estelares,7,203.67,1425.69,Astro Mendes,Sul
+387,2025-07-14,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,1,443.36,443.36,Cosmo Barbosa,Norte
+388,2025-02-12,Mapa da Via Láctea Personalizado,Mapas Astrais,1,63.22,63.22,Cosmo Barbosa,Centro-Oeste
+389,2025-01-22,Scanner de DNA Cósmico,Tecnologia Alienígena,2,845.69,1691.38,Orion Figueiredo,Sul
+390,2025-02-08,Mel de Abelhas de Andrômeda,Comidas Exóticas,5,51.68,258.4,Astro Mendes,Nordeste
+391,2025-06-11,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,1,37.02,37.02,Zara Kowalski,Sul
+392,2025-06-03,Chá de Flores de Saturno,Comidas Exóticas,7,24.51,171.57,Orion Figueiredo,Norte
+393,2025-10-04,Essência de Quasar,Poções Nebulares,7,92.54,647.78,Luna Takahashi,Centro-Oeste
+394,2025-06-27,Poção de Antimatéria (50ml),Poções Nebulares,9,47.78,430.02,Zara Kowalski,Sudeste
+395,2025-11-11,Atlas das Constelações Ocultas,Mapas Astrais,2,129.14,258.28,Nova Pereira,Centro-Oeste
+396,2025-08-19,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,5,490.96,2454.8,Cosmo Barbosa,Sul
+397,2025-12-15,Scanner de DNA Cósmico,Tecnologia Alienígena,7,791.53,5540.71,Nova Pereira,Centro-Oeste
+398,2025-02-07,Rubi de Supernova,Cristais Estelares,5,320.81,1604.05,Zara Kowalski,Nordeste
+399,2025-06-12,Soro de Buraco de Minhoca,Poções Nebulares,3,118.83,356.49,Luna Takahashi,Sudeste
+400,2025-05-19,Cristal de Quartzo Lunar,Cristais Estelares,5,91.4,457.0,Zara Kowalski,Sul
+401,2025-10-12,Ametista das Nebulosas,Cristais Estelares,7,152.5,1067.5,Nova Pereira,Centro-Oeste
+402,2025-02-17,Cristal de Quartzo Lunar,Cristais Estelares,2,90.18,180.36,Nova Pereira,Norte
+403,2025-07-18,Mochila de Gravidade Zero,Tecnologia Alienígena,1,545.58,545.58,Zara Kowalski,Norte
+404,2025-07-14,Essência de Quasar,Poções Nebulares,9,85.84,772.56,Orion Figueiredo,Sul
+405,2025-02-02,Relógio de Dobra Temporal,Tecnologia Alienígena,5,921.47,4607.35,Orion Figueiredo,Centro-Oeste
+406,2025-02-09,Mochila de Gravidade Zero,Tecnologia Alienígena,5,561.43,2807.15,Luna Takahashi,Nordeste
+407,2025-08-23,Soro de Buraco de Minhoca,Poções Nebulares,10,116.76,1167.6,Zara Kowalski,Sul
+408,2025-11-14,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,7,459.82,3218.74,Cosmo Barbosa,Nordeste
+409,2025-11-30,Carta Astral Holográfica,Mapas Astrais,7,234.84,1643.88,Nova Pereira,Sul
+410,2025-04-13,Relógio de Dobra Temporal,Tecnologia Alienígena,10,982.77,9827.7,Cosmo Barbosa,Nordeste
+411,2025-12-22,Soro de Buraco de Minhoca,Poções Nebulares,6,111.3,667.8,Astro Mendes,Centro-Oeste
+412,2025-07-21,Chá de Flores de Saturno,Comidas Exóticas,6,22.64,135.84,Luna Takahashi,Sudeste
+413,2025-04-03,Chá de Flores de Saturno,Comidas Exóticas,10,24.74,247.4,Astro Mendes,Norte
+414,2025-05-30,Topázio Solar,Cristais Estelares,4,76.08,304.32,Astro Mendes,Sudeste
+415,2025-05-04,Guia das 88 Constelações,Mapas Astrais,3,46.92,140.76,Luna Takahashi,Sul
+416,2025-11-03,Guia das 88 Constelações,Mapas Astrais,2,45.68,91.36,Cosmo Barbosa,Norte
+417,2025-12-21,Mapa do Universo Observável,Mapas Astrais,9,380.87,3427.83,Cosmo Barbosa,Norte
+418,2025-02-13,Obsidiana do Buraco Negro,Cristais Estelares,9,207.71,1869.39,Zara Kowalski,Sul
+419,2025-11-27,Óculos de Visão Infraestelar,Tecnologia Alienígena,10,324.3,3243.0,Astro Mendes,Centro-Oeste
+420,2025-05-13,Mochila de Gravidade Zero,Tecnologia Alienígena,2,522.42,1044.84,Orion Figueiredo,Norte
+421,2025-04-24,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,10,39.91,399.1,Cosmo Barbosa,Nordeste
+422,2025-03-19,Guia das 88 Constelações,Mapas Astrais,10,47.31,473.1,Luna Takahashi,Sudeste
+423,2025-02-13,Mapa da Via Láctea Personalizado,Mapas Astrais,5,60.64,303.2,Zara Kowalski,Sul
+424,2025-04-16,Relógio de Dobra Temporal,Tecnologia Alienígena,6,916.37,5498.22,Nova Pereira,Centro-Oeste
+425,2025-12-23,Mochila de Gravidade Zero,Tecnologia Alienígena,2,557.63,1115.26,Cosmo Barbosa,Nordeste
+426,2025-02-28,Obsidiana do Buraco Negro,Cristais Estelares,1,214.2,214.2,Zara Kowalski,Nordeste
+427,2025-10-10,Ametista das Nebulosas,Cristais Estelares,4,154.01,616.04,Orion Figueiredo,Nordeste
+428,2025-07-27,Mel de Abelhas de Andrômeda,Comidas Exóticas,8,53.18,425.44,Astro Mendes,Sul
+429,2025-11-11,Soro de Buraco de Minhoca,Poções Nebulares,7,106.89,748.23,Orion Figueiredo,Centro-Oeste
+430,2025-04-20,Mel de Abelhas de Andrômeda,Comidas Exóticas,7,51.34,359.38,Orion Figueiredo,Nordeste
+431,2025-10-02,Rubi de Supernova,Cristais Estelares,2,320.87,641.74,Orion Figueiredo,Nordeste
+432,2025-12-10,Óculos de Visão Infraestelar,Tecnologia Alienígena,8,327.84,2622.72,Cosmo Barbosa,Norte
+433,2025-10-28,Scanner de DNA Cósmico,Tecnologia Alienígena,7,812.52,5687.64,Zara Kowalski,Nordeste
+434,2025-12-11,Mochila de Gravidade Zero,Tecnologia Alienígena,10,535.76,5357.6,Astro Mendes,Nordeste
+435,2025-06-10,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,2,39.83,79.66,Zara Kowalski,Sul
+436,2025-03-14,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,3,462.66,1387.98,Nova Pereira,Centro-Oeste
+437,2025-08-05,Mapa do Universo Observável,Mapas Astrais,3,362.57,1087.71,Orion Figueiredo,Centro-Oeste
+438,2025-05-28,Chá de Flores de Saturno,Comidas Exóticas,9,21.94,197.46,Orion Figueiredo,Sul
+439,2025-07-03,Mochila de Gravidade Zero,Tecnologia Alienígena,10,525.96,5259.6,Zara Kowalski,Centro-Oeste
+440,2025-09-16,Elixir do Vácuo Cósmico,Poções Nebulares,7,73.88,517.16,Astro Mendes,Centro-Oeste
+441,2025-08-16,Guia das 88 Constelações,Mapas Astrais,7,47.44,332.08,Cosmo Barbosa,Sul
+442,2025-04-23,Rubi de Supernova,Cristais Estelares,1,320.71,320.71,Luna Takahashi,Sudeste
+443,2025-08-23,Óculos de Visão Infraestelar,Tecnologia Alienígena,9,336.73,3030.57,Nova Pereira,Centro-Oeste
+444,2025-05-18,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,2,39.26,78.52,Nova Pereira,Nordeste
+445,2025-08-06,Geleia de Meteorito (200g),Comidas Exóticas,8,30.86,246.88,Zara Kowalski,Sul
+446,2025-02-14,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,8,455.04,3640.32,Cosmo Barbosa,Sudeste
+447,2025-12-30,Elixir do Vácuo Cósmico,Poções Nebulares,10,71.1,711.0,Nova Pereira,Centro-Oeste
+448,2025-04-16,Essência de Quasar,Poções Nebulares,3,93.96,281.88,Zara Kowalski,Norte
+449,2025-03-28,Scanner de DNA Cósmico,Tecnologia Alienígena,5,810.83,4054.15,Luna Takahashi,Nordeste
+450,2025-09-21,Scanner de DNA Cósmico,Tecnologia Alienígena,5,852.43,4262.15,Astro Mendes,Sudeste
+451,2025-12-02,Soro de Buraco de Minhoca,Poções Nebulares,1,123.07,123.07,Orion Figueiredo,Sul
+452,2025-12-13,Elixir do Vácuo Cósmico,Poções Nebulares,6,72.51,435.06,Cosmo Barbosa,Centro-Oeste
+453,2025-07-12,Essência de Quasar,Poções Nebulares,5,91.89,459.45,Cosmo Barbosa,Sudeste
+454,2025-12-22,Topázio Solar,Cristais Estelares,9,79.58,716.22,Luna Takahashi,Centro-Oeste
+455,2025-02-17,Carta Astral Holográfica,Mapas Astrais,10,208.13,2081.3,Astro Mendes,Centro-Oeste
+456,2025-08-08,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,9,464.34,4179.06,Orion Figueiredo,Centro-Oeste
+457,2025-10-23,Relógio de Dobra Temporal,Tecnologia Alienígena,5,900.5,4502.5,Orion Figueiredo,Norte
+458,2025-11-17,Carta Astral Holográfica,Mapas Astrais,1,209.56,209.56,Cosmo Barbosa,Sudeste
+459,2025-08-08,Ametista das Nebulosas,Cristais Estelares,8,152.67,1221.36,Orion Figueiredo,Sul
+460,2025-07-04,Óculos de Visão Infraestelar,Tecnologia Alienígena,5,326.8,1634.0,Luna Takahashi,Sudeste
+461,2025-06-06,Óculos de Visão Infraestelar,Tecnologia Alienígena,1,342.2,342.2,Astro Mendes,Sul
+462,2025-09-02,Mapa da Via Láctea Personalizado,Mapas Astrais,2,56.91,113.82,Zara Kowalski,Sul
+463,2025-01-05,Chá de Flores de Saturno,Comidas Exóticas,9,23.67,213.03,Zara Kowalski,Nordeste
+464,2025-04-28,Topázio Solar,Cristais Estelares,3,76.52,229.56,Cosmo Barbosa,Sudeste
+465,2025-06-03,Cristal de Quartzo Lunar,Cristais Estelares,6,90.36,542.16,Orion Figueiredo,Centro-Oeste
+466,2025-01-05,Elixir do Vácuo Cósmico,Poções Nebulares,2,69.5,139.0,Nova Pereira,Sul
+467,2025-03-19,Carta Astral Holográfica,Mapas Astrais,4,228.68,914.72,Cosmo Barbosa,Norte
+468,2025-03-13,Atlas das Constelações Ocultas,Mapas Astrais,2,139.9,279.8,Zara Kowalski,Norte
+469,2025-03-13,Carta Astral Holográfica,Mapas Astrais,7,218.38,1528.66,Orion Figueiredo,Nordeste
+470,2025-11-08,Ametista das Nebulosas,Cristais Estelares,9,155.92,1403.28,Luna Takahashi,Sudeste
+471,2025-04-07,Óculos de Visão Infraestelar,Tecnologia Alienígena,9,352.91,3176.19,Astro Mendes,Centro-Oeste
+472,2025-02-27,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,4,471.04,1884.16,Orion Figueiredo,Centro-Oeste
+473,2025-01-07,Geleia de Meteorito (200g),Comidas Exóticas,9,32.39,291.51,Luna Takahashi,Nordeste
+474,2025-10-07,Soro de Buraco de Minhoca,Poções Nebulares,10,113.47,1134.7,Astro Mendes,Sul
+475,2025-01-08,Mapa da Via Láctea Personalizado,Mapas Astrais,1,62.18,62.18,Luna Takahashi,Sul
+476,2025-11-18,Cristal de Quartzo Lunar,Cristais Estelares,7,92.24,645.68,Astro Mendes,Norte
+477,2025-10-02,Guia das 88 Constelações,Mapas Astrais,7,43.21,302.47,Nova Pereira,Norte
+478,2025-09-19,Extrato de Pulsar,Poções Nebulares,2,39.76,79.52,Orion Figueiredo,Sul
+479,2025-11-29,Biscoitos de Poeira Estelar,Comidas Exóticas,7,19.62,137.34,Astro Mendes,Sudeste
+480,2025-02-14,Mochila de Gravidade Zero,Tecnologia Alienígena,4,526.32,2105.28,Cosmo Barbosa,Sudeste
+481,2025-12-08,Mapa do Universo Observável,Mapas Astrais,10,335.29,3352.9,Astro Mendes,Sul
+482,2025-03-25,Cristal de Quartzo Lunar,Cristais Estelares,3,94.86,284.58,Cosmo Barbosa,Nordeste
+483,2025-03-06,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,5,36.95,184.75,Astro Mendes,Nordeste
+484,2025-05-20,Cristal de Quartzo Lunar,Cristais Estelares,6,96.29,577.74,Nova Pereira,Sudeste
+485,2025-09-19,Scanner de DNA Cósmico,Tecnologia Alienígena,2,799.05,1598.1,Luna Takahashi,Sudeste
+486,2025-05-11,Mapa do Universo Observável,Mapas Astrais,3,351.7,1055.1,Zara Kowalski,Norte
+487,2025-01-07,Ametista das Nebulosas,Cristais Estelares,9,142.46,1282.14,Orion Figueiredo,Sudeste
+488,2025-04-02,Carta Astral Holográfica,Mapas Astrais,7,238.28,1667.96,Zara Kowalski,Norte
+489,2025-06-13,Atlas das Constelações Ocultas,Mapas Astrais,6,127.35,764.1,Luna Takahashi,Sudeste
+490,2025-01-27,Biscoitos de Poeira Estelar,Comidas Exóticas,2,19.38,38.76,Orion Figueiredo,Sul
+491,2025-08-27,Geleia de Meteorito (200g),Comidas Exóticas,7,28.71,200.97,Luna Takahashi,Nordeste
+492,2025-07-08,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,9,468.41,4215.69,Orion Figueiredo,Nordeste
+493,2025-07-08,Biscoitos de Poeira Estelar,Comidas Exóticas,10,18.64,186.4,Nova Pereira,Centro-Oeste
+494,2025-07-29,Essência de Quasar,Poções Nebulares,4,85.59,342.36,Zara Kowalski,Sul
+495,2025-01-01,Biscoitos de Poeira Estelar,Comidas Exóticas,1,20.65,20.65,Astro Mendes,Centro-Oeste
+496,2025-05-02,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,4,473.45,1893.8,Cosmo Barbosa,Centro-Oeste
+497,2025-04-29,Ametista das Nebulosas,Cristais Estelares,5,144.5,722.5,Nova Pereira,Centro-Oeste
+498,2025-09-16,Mochila de Gravidade Zero,Tecnologia Alienígena,2,569.38,1138.76,Orion Figueiredo,Centro-Oeste
+499,2025-12-06,Rubi de Supernova,Cristais Estelares,10,287.71,2877.1,Orion Figueiredo,Sul
+500,2025-07-21,Relógio de Dobra Temporal,Tecnologia Alienígena,6,979.91,5879.46,Astro Mendes,Nordeste
+501,2025-04-14,Mochila de Gravidade Zero,Tecnologia Alienígena,5,540.79,2703.95,Orion Figueiredo,Norte
+502,2025-08-27,Ametista das Nebulosas,Cristais Estelares,2,146.1,292.2,Luna Takahashi,Centro-Oeste
+503,2025-04-17,Rubi de Supernova,Cristais Estelares,6,328.3,1969.8,Cosmo Barbosa,Nordeste
+504,2025-12-18,Carta Astral Holográfica,Mapas Astrais,2,211.02,422.04,Luna Takahashi,Norte
+505,2025-12-31,Ametista das Nebulosas,Cristais Estelares,6,145.74,874.44,Orion Figueiredo,Nordeste
+506,2025-05-14,Mapa do Universo Observável,Mapas Astrais,1,367.95,367.95,Orion Figueiredo,Sudeste
+507,2025-05-08,Guia das 88 Constelações,Mapas Astrais,9,47.69,429.21,Zara Kowalski,Centro-Oeste
+508,2025-04-24,Ametista das Nebulosas,Cristais Estelares,2,142.67,285.34,Orion Figueiredo,Sul
+509,2025-05-13,Carta Astral Holográfica,Mapas Astrais,2,227.18,454.36,Zara Kowalski,Sudeste
+510,2025-02-17,Ametista das Nebulosas,Cristais Estelares,8,160.6,1284.8,Luna Takahashi,Sudeste
+511,2025-10-21,Topázio Solar,Cristais Estelares,1,73.04,73.04,Cosmo Barbosa,Centro-Oeste
+512,2025-03-30,Mapa da Via Láctea Personalizado,Mapas Astrais,7,63.04,441.28,Luna Takahashi,Sul
+513,2025-03-18,Extrato de Pulsar,Poções Nebulares,5,40.57,202.85,Zara Kowalski,Norte
+514,2025-09-13,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,4,39.68,158.72,Cosmo Barbosa,Norte
+515,2025-03-12,Mapa da Via Láctea Personalizado,Mapas Astrais,2,59.42,118.84,Cosmo Barbosa,Sul
+516,2025-07-15,Chá de Flores de Saturno,Comidas Exóticas,9,24.06,216.54,Astro Mendes,Nordeste
+517,2025-10-17,Mapa do Universo Observável,Mapas Astrais,8,350.46,2803.68,Nova Pereira,Nordeste
+518,2025-11-02,Carta Astral Holográfica,Mapas Astrais,3,208.91,626.73,Orion Figueiredo,Sudeste
+519,2025-10-27,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,8,473.43,3787.44,Orion Figueiredo,Sul
+520,2025-01-29,Ametista das Nebulosas,Cristais Estelares,4,148.4,593.6,Orion Figueiredo,Norte
+521,2025-10-31,Carta Astral Holográfica,Mapas Astrais,3,213.83,641.49,Luna Takahashi,Nordeste
+522,2025-10-16,Geleia de Meteorito (200g),Comidas Exóticas,6,32.65,195.9,Orion Figueiredo,Norte
+523,2025-09-09,Soro de Buraco de Minhoca,Poções Nebulares,9,111.59,1004.31,Zara Kowalski,Sudeste
+524,2025-09-27,Ametista das Nebulosas,Cristais Estelares,10,147.32,1473.2,Cosmo Barbosa,Sudeste
+525,2025-06-24,Scanner de DNA Cósmico,Tecnologia Alienígena,4,835.35,3341.4,Astro Mendes,Sul
+526,2025-12-27,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,1,447.09,447.09,Orion Figueiredo,Sudeste
+527,2025-12-06,Biscoitos de Poeira Estelar,Comidas Exóticas,2,19.01,38.02,Cosmo Barbosa,Norte
+528,2025-03-22,Obsidiana do Buraco Negro,Cristais Estelares,5,199.58,997.9,Astro Mendes,Centro-Oeste
+529,2025-10-15,Carta Astral Holográfica,Mapas Astrais,3,231.28,693.84,Astro Mendes,Norte
+530,2025-07-13,Óculos de Visão Infraestelar,Tecnologia Alienígena,10,363.46,3634.6,Luna Takahashi,Nordeste
+531,2025-10-21,Elixir do Vácuo Cósmico,Poções Nebulares,1,73.73,73.73,Cosmo Barbosa,Norte
+532,2025-11-10,Ametista das Nebulosas,Cristais Estelares,10,149.56,1495.6,Orion Figueiredo,Norte
+533,2025-02-09,Topázio Solar,Cristais Estelares,3,74.88,224.64,Orion Figueiredo,Nordeste
+534,2025-12-10,Óculos de Visão Infraestelar,Tecnologia Alienígena,2,363.83,727.66,Astro Mendes,Nordeste
+535,2025-12-21,Mapa da Via Láctea Personalizado,Mapas Astrais,5,58.79,293.95,Zara Kowalski,Nordeste
+536,2025-08-13,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,1,440.23,440.23,Astro Mendes,Centro-Oeste
+537,2025-06-29,Soro de Buraco de Minhoca,Poções Nebulares,8,121.21,969.68,Nova Pereira,Centro-Oeste
+538,2025-12-18,Topázio Solar,Cristais Estelares,10,78.47,784.7,Orion Figueiredo,Sul
+539,2025-06-13,Mapa da Via Láctea Personalizado,Mapas Astrais,1,59.55,59.55,Luna Takahashi,Sudeste
+540,2025-03-24,Obsidiana do Buraco Negro,Cristais Estelares,3,216.53,649.59,Astro Mendes,Sudeste
+541,2025-11-11,Geleia de Meteorito (200g),Comidas Exóticas,6,31.07,186.42,Cosmo Barbosa,Sudeste
+542,2025-03-22,Atlas das Constelações Ocultas,Mapas Astrais,10,139.77,1397.7,Zara Kowalski,Sudeste
+543,2025-10-11,Óculos de Visão Infraestelar,Tecnologia Alienígena,4,342.86,1371.44,Astro Mendes,Norte
+544,2025-01-26,Relógio de Dobra Temporal,Tecnologia Alienígena,5,886.97,4434.85,Cosmo Barbosa,Norte
+545,2025-01-02,Mel de Abelhas de Andrômeda,Comidas Exóticas,3,51.74,155.22,Cosmo Barbosa,Sudeste
+546,2025-01-14,Scanner de DNA Cósmico,Tecnologia Alienígena,8,764.36,6114.88,Orion Figueiredo,Sul
+547,2025-06-07,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,8,495.11,3960.88,Cosmo Barbosa,Centro-Oeste
+548,2025-07-18,Carta Astral Holográfica,Mapas Astrais,2,229.14,458.28,Orion Figueiredo,Nordeste
+549,2025-05-15,Carta Astral Holográfica,Mapas Astrais,3,222.69,668.07,Cosmo Barbosa,Centro-Oeste
+550,2025-03-19,Óculos de Visão Infraestelar,Tecnologia Alienígena,5,350.74,1753.7,Astro Mendes,Sudeste
+551,2025-10-29,Obsidiana do Buraco Negro,Cristais Estelares,9,202.32,1820.88,Orion Figueiredo,Norte
+552,2025-10-02,Topázio Solar,Cristais Estelares,9,75.86,682.74,Astro Mendes,Centro-Oeste
+553,2025-07-22,Chá de Flores de Saturno,Comidas Exóticas,8,22.38,179.04,Astro Mendes,Sudeste
+554,2025-12-13,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,9,40.56,365.04,Nova Pereira,Sul
+555,2025-03-27,Topázio Solar,Cristais Estelares,3,81.82,245.46,Orion Figueiredo,Sul
+556,2025-12-16,Poção de Antimatéria (50ml),Poções Nebulares,7,43.28,302.96,Cosmo Barbosa,Sul
+557,2025-02-04,Essência de Quasar,Poções Nebulares,5,87.82,439.1,Zara Kowalski,Centro-Oeste
+558,2025-05-22,Mel de Abelhas de Andrômeda,Comidas Exóticas,9,53.94,485.46,Nova Pereira,Centro-Oeste
+559,2025-08-03,Rubi de Supernova,Cristais Estelares,10,308.41,3084.1,Zara Kowalski,Centro-Oeste
+560,2025-02-21,Elixir do Vácuo Cósmico,Poções Nebulares,10,70.08,700.8,Zara Kowalski,Norte
+561,2025-07-30,Obsidiana do Buraco Negro,Cristais Estelares,9,216.3,1946.7,Luna Takahashi,Centro-Oeste
+562,2025-03-30,Mapa do Universo Observável,Mapas Astrais,10,357.23,3572.3,Luna Takahashi,Centro-Oeste
+563,2025-07-25,Essência de Quasar,Poções Nebulares,10,92.59,925.9,Zara Kowalski,Centro-Oeste
+564,2025-05-18,Óculos de Visão Infraestelar,Tecnologia Alienígena,1,359.97,359.97,Luna Takahashi,Sudeste
+565,2025-09-09,Relógio de Dobra Temporal,Tecnologia Alienígena,5,892.75,4463.75,Astro Mendes,Sudeste
+566,2025-08-15,Elixir do Vácuo Cósmico,Poções Nebulares,5,73.99,369.95,Luna Takahashi,Nordeste
+567,2025-04-19,Mapa do Universo Observável,Mapas Astrais,2,342.27,684.54,Cosmo Barbosa,Centro-Oeste
+568,2025-03-23,Biscoitos de Poeira Estelar,Comidas Exóticas,1,19.42,19.42,Zara Kowalski,Nordeste
+569,2025-09-26,Mel de Abelhas de Andrômeda,Comidas Exóticas,3,57.62,172.86,Nova Pereira,Sudeste
+570,2025-05-08,Elixir do Vácuo Cósmico,Poções Nebulares,4,72.6,290.4,Zara Kowalski,Centro-Oeste
+571,2025-08-26,Obsidiana do Buraco Negro,Cristais Estelares,4,198.12,792.48,Nova Pereira,Centro-Oeste
+572,2025-11-01,Cristal de Quartzo Lunar,Cristais Estelares,4,90.43,361.72,Cosmo Barbosa,Sul
+573,2025-03-25,Mapa do Universo Observável,Mapas Astrais,9,350.76,3156.84,Luna Takahashi,Sudeste
+574,2025-10-20,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,7,440.33,3082.31,Orion Figueiredo,Sul
+575,2025-09-20,Elixir do Vácuo Cósmico,Poções Nebulares,5,70.72,353.6,Zara Kowalski,Sudeste
+576,2025-01-05,Atlas das Constelações Ocultas,Mapas Astrais,3,134.18,402.54,Orion Figueiredo,Nordeste
+577,2025-07-12,Biscoitos de Poeira Estelar,Comidas Exóticas,5,19.16,95.8,Luna Takahashi,Centro-Oeste
+578,2025-09-24,Óculos de Visão Infraestelar,Tecnologia Alienígena,8,337.41,2699.28,Nova Pereira,Centro-Oeste
+579,2025-12-06,Geleia de Meteorito (200g),Comidas Exóticas,1,30.7,30.7,Luna Takahashi,Norte
+580,2025-02-25,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,5,37.7,188.5,Cosmo Barbosa,Sudeste
+581,2025-05-14,Relógio de Dobra Temporal,Tecnologia Alienígena,6,971.19,5827.14,Astro Mendes,Nordeste
+582,2025-01-30,Elixir do Vácuo Cósmico,Poções Nebulares,9,71.88,646.92,Nova Pereira,Centro-Oeste
+583,2025-06-01,Óculos de Visão Infraestelar,Tecnologia Alienígena,1,355.38,355.38,Luna Takahashi,Centro-Oeste
+584,2025-10-20,Guia das 88 Constelações,Mapas Astrais,1,46.58,46.58,Orion Figueiredo,Nordeste
+585,2025-12-10,Essência de Quasar,Poções Nebulares,8,95.57,764.56,Luna Takahashi,Norte
+586,2025-02-19,Óculos de Visão Infraestelar,Tecnologia Alienígena,9,331.26,2981.34,Cosmo Barbosa,Sul
+587,2025-06-21,Scanner de DNA Cósmico,Tecnologia Alienígena,3,851.79,2555.37,Astro Mendes,Sudeste
+588,2025-06-07,Extrato de Pulsar,Poções Nebulares,4,42.36,169.44,Cosmo Barbosa,Nordeste
+589,2025-03-02,Relógio de Dobra Temporal,Tecnologia Alienígena,10,894.6,8946.0,Cosmo Barbosa,Sudeste
+590,2025-04-10,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,10,36.41,364.1,Nova Pereira,Sudeste
+591,2025-03-19,Mapa do Universo Observável,Mapas Astrais,5,354.09,1770.45,Orion Figueiredo,Sul
+592,2025-08-23,Mochila de Gravidade Zero,Tecnologia Alienígena,10,595.08,5950.8,Orion Figueiredo,Nordeste
+593,2025-04-01,Poção de Antimatéria (50ml),Poções Nebulares,8,45.0,360.0,Luna Takahashi,Sudeste
+594,2025-03-28,Topázio Solar,Cristais Estelares,5,73.51,367.55,Nova Pereira,Sul
+595,2025-11-21,Mapa da Via Láctea Personalizado,Mapas Astrais,3,62.43,187.29,Cosmo Barbosa,Centro-Oeste
+596,2025-10-01,Guia das 88 Constelações,Mapas Astrais,7,42.69,298.83,Orion Figueiredo,Nordeste
+597,2025-12-13,Obsidiana do Buraco Negro,Cristais Estelares,9,195.62,1760.58,Zara Kowalski,Sul
+598,2025-07-16,Extrato de Pulsar,Poções Nebulares,5,38.68,193.4,Nova Pereira,Norte
+599,2025-06-02,Óculos de Visão Infraestelar,Tecnologia Alienígena,2,363.94,727.88,Luna Takahashi,Centro-Oeste
+600,2025-12-18,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,9,37.93,341.37,Orion Figueiredo,Nordeste
+601,2025-07-26,Carta Astral Holográfica,Mapas Astrais,4,213.47,853.88,Zara Kowalski,Sul
+602,2025-10-29,Elixir do Vácuo Cósmico,Poções Nebulares,4,71.56,286.24,Nova Pereira,Sul
+603,2025-11-24,Obsidiana do Buraco Negro,Cristais Estelares,1,201.16,201.16,Luna Takahashi,Norte
+604,2025-12-05,Geleia de Meteorito (200g),Comidas Exóticas,10,32.87,328.7,Zara Kowalski,Sudeste
+605,2025-03-05,Cristal de Quartzo Lunar,Cristais Estelares,7,91.4,639.8,Nova Pereira,Nordeste
+606,2025-11-19,Atlas das Constelações Ocultas,Mapas Astrais,4,136.0,544.0,Zara Kowalski,Nordeste
+607,2025-11-07,Mapa da Via Láctea Personalizado,Mapas Astrais,9,59.33,533.97,Astro Mendes,Sul
+608,2025-03-02,Mapa da Via Láctea Personalizado,Mapas Astrais,9,63.36,570.24,Luna Takahashi,Sudeste
+609,2025-05-15,Topázio Solar,Cristais Estelares,4,78.0,312.0,Nova Pereira,Sul
+610,2025-10-08,Mochila de Gravidade Zero,Tecnologia Alienígena,5,534.76,2673.8,Cosmo Barbosa,Sul
+611,2025-12-10,Carta Astral Holográfica,Mapas Astrais,4,208.14,832.56,Zara Kowalski,Sudeste
+612,2025-09-19,Mel de Abelhas de Andrômeda,Comidas Exóticas,3,58.99,176.97,Zara Kowalski,Sudeste
+613,2025-06-01,Óculos de Visão Infraestelar,Tecnologia Alienígena,8,372.32,2978.56,Luna Takahashi,Centro-Oeste
+614,2025-05-29,Cristal de Quartzo Lunar,Cristais Estelares,3,97.19,291.57,Luna Takahashi,Nordeste
+615,2025-01-24,Mapa da Via Láctea Personalizado,Mapas Astrais,2,64.55,129.1,Zara Kowalski,Sul
+616,2025-11-15,Extrato de Pulsar,Poções Nebulares,6,43.26,259.56,Luna Takahashi,Sudeste
+617,2025-07-24,Relógio de Dobra Temporal,Tecnologia Alienígena,3,870.27,2610.81,Cosmo Barbosa,Nordeste
+618,2025-03-27,Guia das 88 Constelações,Mapas Astrais,7,47.02,329.14,Zara Kowalski,Sul
+619,2025-10-30,Ametista das Nebulosas,Cristais Estelares,2,151.76,303.52,Cosmo Barbosa,Norte
+620,2025-07-03,Atlas das Constelações Ocultas,Mapas Astrais,10,129.9,1299.0,Nova Pereira,Sudeste
+621,2025-07-30,Soro de Buraco de Minhoca,Poções Nebulares,8,108.3,866.4,Cosmo Barbosa,Sudeste
+622,2025-12-14,Obsidiana do Buraco Negro,Cristais Estelares,6,190.28,1141.68,Nova Pereira,Norte
+623,2025-12-19,Chá de Flores de Saturno,Comidas Exóticas,6,23.13,138.78,Astro Mendes,Norte
+624,2025-12-06,Topázio Solar,Cristais Estelares,4,76.57,306.28,Astro Mendes,Centro-Oeste
+625,2025-11-26,Essência de Quasar,Poções Nebulares,10,84.32,843.2,Orion Figueiredo,Norte
+626,2025-09-09,Guia das 88 Constelações,Mapas Astrais,3,43.16,129.48,Luna Takahashi,Sul
+627,2025-10-09,Relógio de Dobra Temporal,Tecnologia Alienígena,1,923.33,923.33,Astro Mendes,Centro-Oeste
+628,2025-10-21,Atlas das Constelações Ocultas,Mapas Astrais,2,131.43,262.86,Cosmo Barbosa,Sudeste
+629,2025-09-12,Guia das 88 Constelações,Mapas Astrais,6,43.45,260.7,Astro Mendes,Sudeste
+630,2025-10-09,Topázio Solar,Cristais Estelares,7,71.56,500.92,Zara Kowalski,Sudeste
+631,2025-10-15,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,5,41.07,205.35,Orion Figueiredo,Centro-Oeste
+632,2025-08-21,Relógio de Dobra Temporal,Tecnologia Alienígena,1,965.13,965.13,Luna Takahashi,Norte
+633,2025-07-06,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,8,40.08,320.64,Astro Mendes,Centro-Oeste
+634,2025-07-01,Cristal de Quartzo Lunar,Cristais Estelares,4,85.43,341.72,Astro Mendes,Nordeste
+635,2025-01-24,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,6,40.0,240.0,Orion Figueiredo,Centro-Oeste
+636,2025-04-11,Soro de Buraco de Minhoca,Poções Nebulares,2,110.67,221.34,Orion Figueiredo,Sudeste
+637,2025-04-08,Atlas das Constelações Ocultas,Mapas Astrais,8,138.51,1108.08,Astro Mendes,Nordeste
+638,2025-12-11,Topázio Solar,Cristais Estelares,1,81.57,81.57,Nova Pereira,Sudeste
+639,2025-03-10,Guia das 88 Constelações,Mapas Astrais,10,49.09,490.9,Cosmo Barbosa,Sudeste
+640,2025-10-27,Geleia de Meteorito (200g),Comidas Exóticas,9,32.6,293.4,Cosmo Barbosa,Norte
+641,2025-03-07,Essência de Quasar,Poções Nebulares,3,93.24,279.72,Zara Kowalski,Centro-Oeste
+642,2025-07-16,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,6,38.87,233.22,Cosmo Barbosa,Norte
+643,2025-05-31,Extrato de Pulsar,Poções Nebulares,7,43.67,305.69,Cosmo Barbosa,Sul
+644,2025-09-20,Soro de Buraco de Minhoca,Poções Nebulares,10,118.16,1181.6,Luna Takahashi,Norte
+645,2025-11-16,Scanner de DNA Cósmico,Tecnologia Alienígena,4,764.5,3058.0,Astro Mendes,Nordeste
+646,2025-12-22,Óculos de Visão Infraestelar,Tecnologia Alienígena,3,347.67,1043.01,Astro Mendes,Nordeste
+647,2025-10-20,Obsidiana do Buraco Negro,Cristais Estelares,9,204.31,1838.79,Astro Mendes,Centro-Oeste
+648,2025-09-25,Biscoitos de Poeira Estelar,Comidas Exóticas,7,20.25,141.75,Zara Kowalski,Sudeste
+649,2025-04-13,Atlas das Constelações Ocultas,Mapas Astrais,1,135.52,135.52,Luna Takahashi,Sul
+650,2025-12-20,Relógio de Dobra Temporal,Tecnologia Alienígena,3,968.21,2904.63,Luna Takahashi,Sul
+651,2025-02-22,Geleia de Meteorito (200g),Comidas Exóticas,6,32.06,192.36,Nova Pereira,Norte
+652,2025-12-23,Essência de Quasar,Poções Nebulares,7,86.74,607.18,Luna Takahashi,Sudeste
+653,2025-12-17,Guia das 88 Constelações,Mapas Astrais,7,49.1,343.7,Luna Takahashi,Norte
+654,2025-08-15,Cristal de Quartzo Lunar,Cristais Estelares,5,88.14,440.7,Orion Figueiredo,Nordeste
+655,2025-04-10,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,10,37.12,371.2,Luna Takahashi,Centro-Oeste
+656,2025-09-21,Poção de Antimatéria (50ml),Poções Nebulares,3,49.25,147.75,Zara Kowalski,Centro-Oeste
+657,2025-03-08,Topázio Solar,Cristais Estelares,5,77.41,387.05,Orion Figueiredo,Norte
+658,2025-03-21,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,6,469.07,2814.42,Zara Kowalski,Sul
+659,2025-11-17,Scanner de DNA Cósmico,Tecnologia Alienígena,1,831.52,831.52,Nova Pereira,Nordeste
+660,2025-12-29,Mapa do Universo Observável,Mapas Astrais,9,351.2,3160.8,Luna Takahashi,Norte
+661,2025-09-16,Elixir do Vácuo Cósmico,Poções Nebulares,9,64.82,583.38,Orion Figueiredo,Centro-Oeste
+662,2025-04-24,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,7,36.53,255.71,Orion Figueiredo,Nordeste
+663,2025-11-13,Relógio de Dobra Temporal,Tecnologia Alienígena,5,884.39,4421.95,Nova Pereira,Centro-Oeste
+664,2025-08-17,Geleia de Meteorito (200g),Comidas Exóticas,2,31.41,62.82,Orion Figueiredo,Norte
+665,2025-06-14,Chá de Flores de Saturno,Comidas Exóticas,1,23.68,23.68,Cosmo Barbosa,Sudeste
+666,2025-01-13,Carta Astral Holográfica,Mapas Astrais,9,231.83,2086.47,Nova Pereira,Nordeste
+667,2025-06-01,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,8,38.77,310.16,Astro Mendes,Sul
+668,2025-03-27,Scanner de DNA Cósmico,Tecnologia Alienígena,2,851.94,1703.88,Nova Pereira,Norte
+669,2025-04-20,Cristal de Quartzo Lunar,Cristais Estelares,4,94.44,377.76,Astro Mendes,Centro-Oeste
+670,2025-08-11,Ametista das Nebulosas,Cristais Estelares,9,161.04,1449.36,Astro Mendes,Sudeste
+671,2025-01-20,Poção de Antimatéria (50ml),Poções Nebulares,8,47.59,380.72,Zara Kowalski,Sudeste
+672,2025-10-22,Ametista das Nebulosas,Cristais Estelares,5,154.95,774.75,Orion Figueiredo,Nordeste
+673,2025-08-10,Guia das 88 Constelações,Mapas Astrais,8,46.9,375.2,Luna Takahashi,Sudeste
+674,2025-11-13,Mapa da Via Láctea Personalizado,Mapas Astrais,9,56.96,512.64,Zara Kowalski,Norte
+675,2025-02-24,Cristal de Quartzo Lunar,Cristais Estelares,6,97.92,587.52,Luna Takahashi,Nordeste
+676,2025-08-13,Geleia de Meteorito (200g),Comidas Exóticas,5,31.84,159.2,Cosmo Barbosa,Centro-Oeste
+677,2025-03-11,Topázio Solar,Cristais Estelares,3,77.15,231.45,Astro Mendes,Centro-Oeste
+678,2025-11-28,Biscoitos de Poeira Estelar,Comidas Exóticas,3,18.8,56.4,Luna Takahashi,Sudeste
+679,2025-01-03,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,3,36.71,110.13,Nova Pereira,Norte
+680,2025-06-06,Mapa do Universo Observável,Mapas Astrais,9,382.11,3438.99,Orion Figueiredo,Nordeste
+681,2025-04-05,Soro de Buraco de Minhoca,Poções Nebulares,9,108.79,979.11,Orion Figueiredo,Norte
+682,2025-10-18,Óculos de Visão Infraestelar,Tecnologia Alienígena,2,331.27,662.54,Zara Kowalski,Norte
+683,2025-02-04,Mapa do Universo Observável,Mapas Astrais,2,347.66,695.32,Luna Takahashi,Sudeste
+684,2025-07-02,Essência de Quasar,Poções Nebulares,8,96.16,769.28,Orion Figueiredo,Sul
+685,2025-04-10,Obsidiana do Buraco Negro,Cristais Estelares,10,192.0,1920.0,Luna Takahashi,Centro-Oeste
+686,2025-12-22,Carta Astral Holográfica,Mapas Astrais,10,229.71,2297.1,Nova Pereira,Sul
+687,2025-08-08,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,6,40.6,243.6,Orion Figueiredo,Sudeste
+688,2025-11-25,Óculos de Visão Infraestelar,Tecnologia Alienígena,4,358.27,1433.08,Cosmo Barbosa,Nordeste
+689,2025-08-25,Óculos de Visão Infraestelar,Tecnologia Alienígena,6,366.69,2200.14,Cosmo Barbosa,Nordeste
+690,2025-11-27,Mochila de Gravidade Zero,Tecnologia Alienígena,9,530.51,4774.59,Nova Pereira,Sudeste
+691,2025-11-17,Óculos de Visão Infraestelar,Tecnologia Alienígena,9,332.04,2988.36,Zara Kowalski,Sudeste
+692,2025-10-24,Rubi de Supernova,Cristais Estelares,1,321.46,321.46,Cosmo Barbosa,Norte
+693,2025-10-04,Poção de Antimatéria (50ml),Poções Nebulares,9,44.51,400.59,Cosmo Barbosa,Sul
+694,2025-10-29,Mochila de Gravidade Zero,Tecnologia Alienígena,4,594.96,2379.84,Astro Mendes,Nordeste
+695,2025-07-23,Soro de Buraco de Minhoca,Poções Nebulares,9,114.97,1034.73,Luna Takahashi,Norte
+696,2025-09-21,Ametista das Nebulosas,Cristais Estelares,10,157.79,1577.9,Orion Figueiredo,Centro-Oeste
+697,2025-12-04,Elixir do Vácuo Cósmico,Poções Nebulares,10,73.73,737.3,Orion Figueiredo,Centro-Oeste
+698,2025-04-29,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,4,489.44,1957.76,Zara Kowalski,Nordeste
+699,2025-09-23,Óculos de Visão Infraestelar,Tecnologia Alienígena,1,356.05,356.05,Luna Takahashi,Centro-Oeste
+700,2025-11-29,Guia das 88 Constelações,Mapas Astrais,1,42.92,42.92,Luna Takahashi,Sudeste
+701,2025-10-19,Biscoitos de Poeira Estelar,Comidas Exóticas,5,19.6,98.0,Orion Figueiredo,Centro-Oeste
+702,2025-02-09,Carta Astral Holográfica,Mapas Astrais,10,229.51,2295.1,Nova Pereira,Nordeste
+703,2025-06-26,Atlas das Constelações Ocultas,Mapas Astrais,9,130.4,1173.6,Cosmo Barbosa,Centro-Oeste
+704,2025-08-14,Geleia de Meteorito (200g),Comidas Exóticas,9,32.36,291.24,Orion Figueiredo,Sul
+705,2025-04-06,Rubi de Supernova,Cristais Estelares,5,294.42,1472.1,Orion Figueiredo,Nordeste
+706,2025-06-19,Geleia de Meteorito (200g),Comidas Exóticas,4,30.26,121.04,Astro Mendes,Sudeste
+707,2025-03-24,Guia das 88 Constelações,Mapas Astrais,8,44.07,352.56,Astro Mendes,Centro-Oeste
+708,2025-10-31,Ametista das Nebulosas,Cristais Estelares,1,145.28,145.28,Orion Figueiredo,Sul
+709,2025-03-27,Geleia de Meteorito (200g),Comidas Exóticas,10,29.06,290.6,Luna Takahashi,Sul
+710,2025-11-23,Mel de Abelhas de Andrômeda,Comidas Exóticas,10,59.15,591.5,Zara Kowalski,Nordeste
+711,2025-08-30,Ametista das Nebulosas,Cristais Estelares,8,156.04,1248.32,Cosmo Barbosa,Sul
+712,2025-10-26,Soro de Buraco de Minhoca,Poções Nebulares,10,108.8,1088.0,Orion Figueiredo,Norte
+713,2025-06-25,Biscoitos de Poeira Estelar,Comidas Exóticas,3,20.01,60.03,Cosmo Barbosa,Norte
+714,2025-03-09,Geleia de Meteorito (200g),Comidas Exóticas,4,30.1,120.4,Zara Kowalski,Sudeste
+715,2025-03-18,Essência de Quasar,Poções Nebulares,9,92.63,833.67,Nova Pereira,Sudeste
+716,2025-09-30,Soro de Buraco de Minhoca,Poções Nebulares,10,116.48,1164.8,Nova Pereira,Sudeste
+717,2025-10-04,Topázio Solar,Cristais Estelares,3,81.29,243.87,Zara Kowalski,Centro-Oeste
+718,2025-12-24,Mel de Abelhas de Andrômeda,Comidas Exóticas,6,58.39,350.34,Nova Pereira,Centro-Oeste
+719,2025-12-23,Soro de Buraco de Minhoca,Poções Nebulares,7,112.29,786.03,Nova Pereira,Sudeste
+720,2025-04-30,Atlas das Constelações Ocultas,Mapas Astrais,5,131.78,658.9,Zara Kowalski,Nordeste
+721,2025-01-03,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,7,37.47,262.29,Astro Mendes,Sudeste
+722,2025-07-12,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,2,38.96,77.92,Astro Mendes,Sul
+723,2025-08-07,Mochila de Gravidade Zero,Tecnologia Alienígena,6,530.33,3181.98,Astro Mendes,Norte
+724,2025-07-07,Relógio de Dobra Temporal,Tecnologia Alienígena,9,912.08,8208.72,Nova Pereira,Nordeste
+725,2025-10-13,Atlas das Constelações Ocultas,Mapas Astrais,7,133.23,932.61,Cosmo Barbosa,Sul
+726,2025-06-07,Scanner de DNA Cósmico,Tecnologia Alienígena,9,797.6,7178.4,Nova Pereira,Nordeste
+727,2025-08-17,Atlas das Constelações Ocultas,Mapas Astrais,2,137.02,274.04,Astro Mendes,Sul
+728,2025-06-23,Ametista das Nebulosas,Cristais Estelares,9,151.41,1362.69,Nova Pereira,Norte
+729,2025-01-03,Ametista das Nebulosas,Cristais Estelares,7,164.09,1148.63,Zara Kowalski,Sul
+730,2025-05-15,Mapa do Universo Observável,Mapas Astrais,7,337.03,2359.21,Orion Figueiredo,Nordeste
+731,2025-07-25,Rubi de Supernova,Cristais Estelares,1,317.5,317.5,Nova Pereira,Norte
+732,2025-03-31,Scanner de DNA Cósmico,Tecnologia Alienígena,1,851.65,851.65,Astro Mendes,Centro-Oeste
+733,2025-09-23,Mapa da Via Láctea Personalizado,Mapas Astrais,4,64.55,258.2,Luna Takahashi,Sul
+734,2025-04-29,Rubi de Supernova,Cristais Estelares,9,308.11,2772.99,Nova Pereira,Sul
+735,2025-03-22,Obsidiana do Buraco Negro,Cristais Estelares,4,209.55,838.2,Zara Kowalski,Nordeste
+736,2025-04-13,Carta Astral Holográfica,Mapas Astrais,7,221.37,1549.59,Nova Pereira,Sudeste
+737,2025-10-14,Cristal de Quartzo Lunar,Cristais Estelares,9,89.24,803.16,Nova Pereira,Nordeste
+738,2025-04-10,Relógio de Dobra Temporal,Tecnologia Alienígena,4,936.75,3747.0,Cosmo Barbosa,Centro-Oeste
+739,2025-09-17,Geleia de Meteorito (200g),Comidas Exóticas,5,29.19,145.95,Zara Kowalski,Norte
+740,2025-03-01,Rubi de Supernova,Cristais Estelares,5,300.2,1501.0,Nova Pereira,Nordeste
+741,2025-07-13,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,5,39.95,199.75,Nova Pereira,Centro-Oeste
+742,2025-10-28,Extrato de Pulsar,Poções Nebulares,8,41.98,335.84,Zara Kowalski,Centro-Oeste
+743,2025-04-23,Obsidiana do Buraco Negro,Cristais Estelares,2,201.38,402.76,Astro Mendes,Sul
+744,2025-01-05,Mochila de Gravidade Zero,Tecnologia Alienígena,6,564.08,3384.48,Astro Mendes,Nordeste
+745,2025-06-25,Extrato de Pulsar,Poções Nebulares,2,40.29,80.58,Zara Kowalski,Norte
+746,2025-10-21,Soro de Buraco de Minhoca,Poções Nebulares,6,112.34,674.04,Luna Takahashi,Sul
+747,2025-05-04,Soro de Buraco de Minhoca,Poções Nebulares,4,110.35,441.4,Luna Takahashi,Sul
+748,2025-07-02,Elixir do Vácuo Cósmico,Poções Nebulares,4,72.59,290.36,Orion Figueiredo,Sudeste
+749,2025-10-05,Cristal de Quartzo Lunar,Cristais Estelares,8,93.68,749.44,Zara Kowalski,Centro-Oeste
+750,2025-10-22,Scanner de DNA Cósmico,Tecnologia Alienígena,6,798.6,4791.6,Luna Takahashi,Centro-Oeste
+751,2025-10-23,Essência de Quasar,Poções Nebulares,5,88.85,444.25,Orion Figueiredo,Sudeste
+752,2025-01-17,Mel de Abelhas de Andrômeda,Comidas Exóticas,8,58.91,471.28,Nova Pereira,Nordeste
+753,2025-12-24,Atlas das Constelações Ocultas,Mapas Astrais,8,141.45,1131.6,Nova Pereira,Centro-Oeste
+754,2025-07-14,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,1,483.41,483.41,Nova Pereira,Sudeste
+755,2025-04-06,Relógio de Dobra Temporal,Tecnologia Alienígena,10,971.24,9712.4,Nova Pereira,Nordeste
+756,2025-06-25,Extrato de Pulsar,Poções Nebulares,8,43.64,349.12,Luna Takahashi,Sul
+757,2025-07-10,Guia das 88 Constelações,Mapas Astrais,4,45.48,181.92,Luna Takahashi,Centro-Oeste
+758,2025-10-22,Mochila de Gravidade Zero,Tecnologia Alienígena,3,568.61,1705.83,Astro Mendes,Sul
+759,2025-07-15,Obsidiana do Buraco Negro,Cristais Estelares,4,206.56,826.24,Orion Figueiredo,Sul
+760,2025-09-13,Soro de Buraco de Minhoca,Poções Nebulares,1,109.37,109.37,Orion Figueiredo,Norte
+761,2025-10-15,Biscoitos de Poeira Estelar,Comidas Exóticas,8,18.81,150.48,Nova Pereira,Sudeste
+762,2025-05-11,Mapa da Via Láctea Personalizado,Mapas Astrais,3,57.44,172.32,Cosmo Barbosa,Sudeste
+763,2025-10-14,Carta Astral Holográfica,Mapas Astrais,5,219.91,1099.55,Nova Pereira,Nordeste
+764,2025-12-14,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,7,445.27,3116.89,Nova Pereira,Sul
+765,2025-05-26,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,9,37.0,333.0,Luna Takahashi,Nordeste
+766,2025-07-15,Mel de Abelhas de Andrômeda,Comidas Exóticas,8,58.51,468.08,Nova Pereira,Nordeste
+767,2025-06-22,Atlas das Constelações Ocultas,Mapas Astrais,3,134.95,404.85,Cosmo Barbosa,Norte
+768,2025-06-25,Mel de Abelhas de Andrômeda,Comidas Exóticas,2,51.94,103.88,Orion Figueiredo,Nordeste
+769,2025-07-22,Relógio de Dobra Temporal,Tecnologia Alienígena,5,936.62,4683.1,Luna Takahashi,Centro-Oeste
+770,2025-07-31,Scanner de DNA Cósmico,Tecnologia Alienígena,9,853.97,7685.73,Orion Figueiredo,Sul
+771,2025-12-25,Ametista das Nebulosas,Cristais Estelares,4,157.29,629.16,Astro Mendes,Sudeste
+772,2025-02-02,Elixir do Vácuo Cósmico,Poções Nebulares,7,65.17,456.19,Cosmo Barbosa,Norte
+773,2025-02-12,Cristal de Quartzo Lunar,Cristais Estelares,7,92.47,647.29,Zara Kowalski,Nordeste
+774,2025-07-19,Chá de Flores de Saturno,Comidas Exóticas,2,23.59,47.18,Luna Takahashi,Sul
+775,2025-03-09,Extrato de Pulsar,Poções Nebulares,8,41.65,333.2,Nova Pereira,Sul
+776,2025-06-16,Cristal de Quartzo Lunar,Cristais Estelares,6,97.01,582.06,Cosmo Barbosa,Centro-Oeste
+777,2025-12-24,Biscoitos de Poeira Estelar,Comidas Exóticas,9,19.22,172.98,Nova Pereira,Sul
+778,2025-11-22,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,8,39.59,316.72,Nova Pereira,Centro-Oeste
+779,2025-09-04,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,5,41.17,205.85,Nova Pereira,Sul
+780,2025-05-14,Topázio Solar,Cristais Estelares,5,75.26,376.3,Orion Figueiredo,Nordeste
+781,2025-03-11,Cristal de Quartzo Lunar,Cristais Estelares,9,96.4,867.6,Luna Takahashi,Nordeste
+782,2025-09-09,Mapa do Universo Observável,Mapas Astrais,1,368.5,368.5,Cosmo Barbosa,Nordeste
+783,2025-01-04,Topázio Solar,Cristais Estelares,5,77.86,389.3,Nova Pereira,Nordeste
+784,2025-05-08,Soro de Buraco de Minhoca,Poções Nebulares,9,113.74,1023.66,Orion Figueiredo,Centro-Oeste
+785,2025-11-17,Atlas das Constelações Ocultas,Mapas Astrais,5,124.08,620.4,Orion Figueiredo,Norte
+786,2025-09-30,Biscoitos de Poeira Estelar,Comidas Exóticas,5,19.79,98.95,Luna Takahashi,Centro-Oeste
+787,2025-02-26,Poção de Antimatéria (50ml),Poções Nebulares,3,43.67,131.01,Astro Mendes,Centro-Oeste
+788,2025-09-09,Mel de Abelhas de Andrômeda,Comidas Exóticas,5,56.97,284.85,Orion Figueiredo,Nordeste
+789,2025-01-12,Ametista das Nebulosas,Cristais Estelares,1,164.21,164.21,Orion Figueiredo,Sudeste
+790,2025-01-05,Relógio de Dobra Temporal,Tecnologia Alienígena,3,951.45,2854.35,Orion Figueiredo,Sudeste
+791,2025-08-04,Poção de Antimatéria (50ml),Poções Nebulares,8,44.22,353.76,Luna Takahashi,Centro-Oeste
+792,2025-03-16,Mochila de Gravidade Zero,Tecnologia Alienígena,1,548.75,548.75,Zara Kowalski,Nordeste
+793,2025-04-09,Mapa da Via Láctea Personalizado,Mapas Astrais,9,61.13,550.17,Luna Takahashi,Centro-Oeste
+794,2025-08-15,Cristal de Quartzo Lunar,Cristais Estelares,4,90.59,362.36,Orion Figueiredo,Sudeste
+795,2025-04-17,Soro de Buraco de Minhoca,Poções Nebulares,2,115.16,230.32,Cosmo Barbosa,Centro-Oeste
+796,2025-01-22,Relógio de Dobra Temporal,Tecnologia Alienígena,3,939.83,2819.49,Astro Mendes,Norte
+797,2025-06-02,Geleia de Meteorito (200g),Comidas Exóticas,5,30.56,152.8,Orion Figueiredo,Nordeste
+798,2025-08-11,Ametista das Nebulosas,Cristais Estelares,2,147.71,295.42,Luna Takahashi,Sudeste
+799,2025-05-05,Extrato de Pulsar,Poções Nebulares,10,38.62,386.2,Zara Kowalski,Sudeste
+800,2025-02-15,Mel de Abelhas de Andrômeda,Comidas Exóticas,10,52.56,525.6,Orion Figueiredo,Sul
+801,2025-11-17,Mapa da Via Láctea Personalizado,Mapas Astrais,10,59.95,599.5,Zara Kowalski,Sudeste
+802,2025-03-06,Óculos de Visão Infraestelar,Tecnologia Alienígena,9,362.3,3260.7,Cosmo Barbosa,Sul
+803,2025-08-13,Scanner de DNA Cósmico,Tecnologia Alienígena,6,835.25,5011.5,Astro Mendes,Sul
+804,2025-05-09,Topázio Solar,Cristais Estelares,6,79.29,475.74,Zara Kowalski,Centro-Oeste
+805,2025-09-08,Mapa do Universo Observável,Mapas Astrais,5,360.89,1804.45,Orion Figueiredo,Norte
+806,2025-08-28,Essência de Quasar,Poções Nebulares,6,87.87,527.22,Luna Takahashi,Norte
+807,2025-08-19,Chá de Flores de Saturno,Comidas Exóticas,2,23.17,46.34,Luna Takahashi,Nordeste
+808,2025-11-23,Biscoitos de Poeira Estelar,Comidas Exóticas,8,17.96,143.68,Nova Pereira,Centro-Oeste
+809,2025-11-14,Poção de Antimatéria (50ml),Poções Nebulares,10,48.53,485.3,Orion Figueiredo,Nordeste
+810,2025-12-16,Rubi de Supernova,Cristais Estelares,7,293.45,2054.15,Cosmo Barbosa,Norte
+811,2025-11-25,Essência de Quasar,Poções Nebulares,5,87.86,439.3,Luna Takahashi,Sudeste
+812,2025-03-08,Rubi de Supernova,Cristais Estelares,2,286.87,573.74,Orion Figueiredo,Sudeste
+813,2025-01-17,Poção de Antimatéria (50ml),Poções Nebulares,8,44.04,352.32,Nova Pereira,Centro-Oeste
+814,2025-05-12,Mapa do Universo Observável,Mapas Astrais,10,369.21,3692.1,Zara Kowalski,Nordeste
+815,2025-04-17,Essência de Quasar,Poções Nebulares,2,83.77,167.54,Astro Mendes,Centro-Oeste
+816,2025-08-01,Topázio Solar,Cristais Estelares,1,75.21,75.21,Luna Takahashi,Sudeste
+817,2025-02-06,Biscoitos de Poeira Estelar,Comidas Exóticas,9,18.07,162.63,Luna Takahashi,Sudeste
+818,2025-04-29,Essência de Quasar,Poções Nebulares,2,84.94,169.88,Nova Pereira,Centro-Oeste
+819,2025-10-19,Elixir do Vácuo Cósmico,Poções Nebulares,9,70.78,637.02,Astro Mendes,Sul
+820,2025-11-23,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,7,40.25,281.75,Nova Pereira,Nordeste
+821,2025-04-03,Guia das 88 Constelações,Mapas Astrais,2,43.78,87.56,Nova Pereira,Centro-Oeste
+822,2025-11-04,Biscoitos de Poeira Estelar,Comidas Exóticas,3,19.47,58.41,Cosmo Barbosa,Nordeste
+823,2025-07-31,Scanner de DNA Cósmico,Tecnologia Alienígena,6,839.85,5039.1,Astro Mendes,Centro-Oeste
+824,2025-04-20,Scanner de DNA Cósmico,Tecnologia Alienígena,4,806.89,3227.56,Cosmo Barbosa,Norte
+825,2025-07-23,Relógio de Dobra Temporal,Tecnologia Alienígena,8,915.31,7322.48,Zara Kowalski,Sudeste
+826,2025-06-04,Scanner de DNA Cósmico,Tecnologia Alienígena,1,801.56,801.56,Zara Kowalski,Nordeste
+827,2025-12-20,Elixir do Vácuo Cósmico,Poções Nebulares,6,64.34,386.04,Luna Takahashi,Norte
+828,2025-03-21,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,10,41.27,412.7,Zara Kowalski,Sudeste
+829,2025-07-07,Carta Astral Holográfica,Mapas Astrais,3,212.6,637.8,Nova Pereira,Sul
+830,2025-07-24,Extrato de Pulsar,Poções Nebulares,5,38.46,192.3,Nova Pereira,Sul
+831,2025-12-20,Obsidiana do Buraco Negro,Cristais Estelares,8,195.09,1560.72,Astro Mendes,Norte
+832,2025-10-23,Rubi de Supernova,Cristais Estelares,5,286.59,1432.95,Cosmo Barbosa,Sudeste
+833,2025-08-11,Obsidiana do Buraco Negro,Cristais Estelares,6,216.29,1297.74,Cosmo Barbosa,Sudeste
+834,2025-11-20,Essência de Quasar,Poções Nebulares,1,91.97,91.97,Cosmo Barbosa,Sudeste
+835,2025-10-17,Scanner de DNA Cósmico,Tecnologia Alienígena,1,778.36,778.36,Orion Figueiredo,Nordeste
+836,2025-07-21,Chá de Flores de Saturno,Comidas Exóticas,3,21.55,64.65,Cosmo Barbosa,Norte
+837,2025-05-29,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,2,37.27,74.54,Cosmo Barbosa,Sul
+838,2025-01-26,Extrato de Pulsar,Poções Nebulares,2,40.75,81.5,Nova Pereira,Centro-Oeste
+839,2025-12-24,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,7,471.52,3300.64,Orion Figueiredo,Sul
+840,2025-11-30,Mapa do Universo Observável,Mapas Astrais,4,358.01,1432.04,Nova Pereira,Sul
+841,2025-02-06,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,9,37.4,336.6,Luna Takahashi,Centro-Oeste
+842,2025-07-31,Scanner de DNA Cósmico,Tecnologia Alienígena,2,754.17,1508.34,Cosmo Barbosa,Nordeste
+843,2025-12-02,Óculos de Visão Infraestelar,Tecnologia Alienígena,6,339.57,2037.42,Zara Kowalski,Nordeste
+844,2025-08-15,Extrato de Pulsar,Poções Nebulares,10,42.82,428.2,Nova Pereira,Sul
+845,2025-07-11,Mapa da Via Láctea Personalizado,Mapas Astrais,4,58.7,234.8,Orion Figueiredo,Sudeste
+846,2025-03-17,Cristal de Quartzo Lunar,Cristais Estelares,4,98.2,392.8,Luna Takahashi,Sudeste
+847,2025-01-12,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,5,467.95,2339.75,Luna Takahashi,Sul
+848,2025-05-13,Chá de Flores de Saturno,Comidas Exóticas,4,23.22,92.88,Nova Pereira,Centro-Oeste
+849,2025-12-06,Chá de Flores de Saturno,Comidas Exóticas,1,22.65,22.65,Nova Pereira,Sudeste
+850,2025-12-23,Óculos de Visão Infraestelar,Tecnologia Alienígena,1,336.49,336.49,Nova Pereira,Nordeste
+851,2025-12-05,Topázio Solar,Cristais Estelares,1,71.9,71.9,Luna Takahashi,Nordeste
+852,2025-11-29,Cristal de Quartzo Lunar,Cristais Estelares,5,97.1,485.5,Cosmo Barbosa,Sul
+853,2025-09-06,Mapa do Universo Observável,Mapas Astrais,2,379.84,759.68,Nova Pereira,Norte
+854,2025-08-23,Ametista das Nebulosas,Cristais Estelares,4,153.66,614.64,Nova Pereira,Sudeste
+855,2025-09-08,Ametista das Nebulosas,Cristais Estelares,9,149.26,1343.34,Cosmo Barbosa,Sul
+856,2025-06-04,Obsidiana do Buraco Negro,Cristais Estelares,6,200.56,1203.36,Orion Figueiredo,Norte
+857,2025-01-16,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,5,497.52,2487.6,Nova Pereira,Nordeste
+858,2025-12-03,Elixir do Vácuo Cósmico,Poções Nebulares,6,73.21,439.26,Orion Figueiredo,Sudeste
+859,2025-12-18,Mapa do Universo Observável,Mapas Astrais,10,378.21,3782.1,Orion Figueiredo,Centro-Oeste
+860,2025-06-09,Essência de Quasar,Poções Nebulares,3,89.23,267.69,Nova Pereira,Nordeste
+861,2025-03-12,Mapa do Universo Observável,Mapas Astrais,3,343.26,1029.78,Nova Pereira,Norte
+862,2025-09-26,Elixir do Vácuo Cósmico,Poções Nebulares,5,71.1,355.5,Orion Figueiredo,Centro-Oeste
+863,2025-10-13,Essência de Quasar,Poções Nebulares,3,87.79,263.37,Nova Pereira,Sudeste
+864,2025-06-13,Extrato de Pulsar,Poções Nebulares,3,42.26,126.78,Cosmo Barbosa,Centro-Oeste
+865,2025-04-07,Mochila de Gravidade Zero,Tecnologia Alienígena,5,534.06,2670.3,Zara Kowalski,Sul
+866,2025-11-07,Poção de Antimatéria (50ml),Poções Nebulares,10,46.91,469.1,Nova Pereira,Norte
+867,2025-01-14,Essência de Quasar,Poções Nebulares,4,86.65,346.6,Luna Takahashi,Sudeste
+868,2025-08-29,Atlas das Constelações Ocultas,Mapas Astrais,9,138.92,1250.28,Astro Mendes,Nordeste
+869,2025-03-25,Soro de Buraco de Minhoca,Poções Nebulares,8,114.36,914.88,Orion Figueiredo,Sul
+870,2025-07-31,Topázio Solar,Cristais Estelares,1,81.55,81.55,Orion Figueiredo,Sul
+871,2025-08-13,Poção de Antimatéria (50ml),Poções Nebulares,3,49.01,147.03,Nova Pereira,Centro-Oeste
+872,2025-01-22,Mochila de Gravidade Zero,Tecnologia Alienígena,4,556.76,2227.04,Nova Pereira,Centro-Oeste
+873,2025-10-20,Mochila de Gravidade Zero,Tecnologia Alienígena,10,598.89,5988.9,Nova Pereira,Norte
+874,2025-08-22,Geleia de Meteorito (200g),Comidas Exóticas,9,28.9,260.1,Zara Kowalski,Sul
+875,2025-01-21,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,7,41.6,291.2,Nova Pereira,Centro-Oeste
+876,2025-07-23,Geleia de Meteorito (200g),Comidas Exóticas,4,29.71,118.84,Luna Takahashi,Nordeste
+877,2025-01-28,Atlas das Constelações Ocultas,Mapas Astrais,7,128.25,897.75,Astro Mendes,Norte
+878,2025-09-14,Soro de Buraco de Minhoca,Poções Nebulares,8,107.92,863.36,Zara Kowalski,Sul
+879,2025-06-15,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,3,38.24,114.72,Cosmo Barbosa,Sudeste
+880,2025-04-14,Soro de Buraco de Minhoca,Poções Nebulares,10,121.46,1214.6,Cosmo Barbosa,Sudeste
+881,2025-03-05,Relógio de Dobra Temporal,Tecnologia Alienígena,3,951.87,2855.61,Zara Kowalski,Sudeste
+882,2025-07-16,Carta Astral Holográfica,Mapas Astrais,2,225.26,450.52,Astro Mendes,Norte
+883,2025-01-23,Chá de Flores de Saturno,Comidas Exóticas,7,23.23,162.61,Orion Figueiredo,Nordeste
+884,2025-04-02,Chá de Flores de Saturno,Comidas Exóticas,3,24.31,72.93,Astro Mendes,Sudeste
+885,2025-08-17,Carta Astral Holográfica,Mapas Astrais,5,232.04,1160.2,Luna Takahashi,Sul
+886,2025-05-10,Ametista das Nebulosas,Cristais Estelares,4,142.48,569.92,Zara Kowalski,Centro-Oeste
+887,2025-11-08,Guia das 88 Constelações,Mapas Astrais,9,48.09,432.81,Cosmo Barbosa,Sul
+888,2025-08-15,Essência de Quasar,Poções Nebulares,8,89.59,716.72,Zara Kowalski,Norte
+889,2025-05-23,Geleia de Meteorito (200g),Comidas Exóticas,4,32.36,129.44,Nova Pereira,Norte
+890,2025-12-01,Poção de Antimatéria (50ml),Poções Nebulares,3,43.75,131.25,Luna Takahashi,Sudeste
+891,2025-06-02,Poção de Antimatéria (50ml),Poções Nebulares,10,48.41,484.1,Luna Takahashi,Sudeste
+892,2025-03-24,Cristal de Quartzo Lunar,Cristais Estelares,7,98.81,691.67,Astro Mendes,Nordeste
+893,2025-04-01,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,10,40.48,404.8,Cosmo Barbosa,Norte
+894,2025-06-15,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,2,489.92,979.84,Luna Takahashi,Centro-Oeste
+895,2025-08-30,Topázio Solar,Cristais Estelares,9,71.88,646.92,Orion Figueiredo,Sudeste
+896,2025-04-18,Relógio de Dobra Temporal,Tecnologia Alienígena,9,910.76,8196.84,Astro Mendes,Sul
+897,2025-11-19,Geleia de Meteorito (200g),Comidas Exóticas,2,30.97,61.94,Nova Pereira,Sudeste
+898,2025-06-12,Mapa do Universo Observável,Mapas Astrais,5,354.82,1774.1,Luna Takahashi,Norte
+899,2025-11-11,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,6,41.28,247.68,Nova Pereira,Centro-Oeste
+900,2025-11-09,Mel de Abelhas de Andrômeda,Comidas Exóticas,8,57.84,462.72,Orion Figueiredo,Nordeste
+901,2025-11-17,Poção de Antimatéria (50ml),Poções Nebulares,2,42.91,85.82,Zara Kowalski,Sul
+902,2025-06-29,Mel de Abelhas de Andrômeda,Comidas Exóticas,7,51.67,361.69,Nova Pereira,Sul
+903,2025-02-04,Ametista das Nebulosas,Cristais Estelares,5,148.13,740.65,Luna Takahashi,Nordeste
+904,2025-02-28,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,6,40.37,242.22,Astro Mendes,Nordeste
+905,2025-01-15,Mochila de Gravidade Zero,Tecnologia Alienígena,10,572.28,5722.8,Orion Figueiredo,Sul
+906,2025-01-19,Relógio de Dobra Temporal,Tecnologia Alienígena,8,978.57,7828.56,Astro Mendes,Sul
+907,2025-10-02,Atlas das Constelações Ocultas,Mapas Astrais,8,139.81,1118.48,Luna Takahashi,Centro-Oeste
+908,2025-12-14,Mapa da Via Láctea Personalizado,Mapas Astrais,9,59.59,536.31,Luna Takahashi,Norte
+909,2025-06-19,Geleia de Meteorito (200g),Comidas Exóticas,4,30.99,123.96,Luna Takahashi,Sudeste
+910,2025-07-12,Extrato de Pulsar,Poções Nebulares,1,39.93,39.93,Astro Mendes,Norte
+911,2025-11-01,Essência de Quasar,Poções Nebulares,10,88.74,887.4,Zara Kowalski,Nordeste
+912,2025-09-12,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,5,465.46,2327.3,Orion Figueiredo,Nordeste
+913,2025-03-31,Carta Astral Holográfica,Mapas Astrais,4,225.3,901.2,Zara Kowalski,Nordeste
+914,2025-01-13,Ametista das Nebulosas,Cristais Estelares,2,152.38,304.76,Cosmo Barbosa,Norte
+915,2025-09-26,Elixir do Vácuo Cósmico,Poções Nebulares,6,73.48,440.88,Luna Takahashi,Nordeste
+916,2025-03-09,Poção de Antimatéria (50ml),Poções Nebulares,9,47.32,425.88,Orion Figueiredo,Sudeste
+917,2025-06-09,Guia das 88 Constelações,Mapas Astrais,9,43.44,390.96,Zara Kowalski,Norte
+918,2025-02-22,Obsidiana do Buraco Negro,Cristais Estelares,8,216.57,1732.56,Nova Pereira,Nordeste
+919,2025-04-18,Rubi de Supernova,Cristais Estelares,5,313.64,1568.2,Luna Takahashi,Sul
+920,2025-08-14,Extrato de Pulsar,Poções Nebulares,5,41.09,205.45,Astro Mendes,Sudeste
+921,2025-01-08,Óculos de Visão Infraestelar,Tecnologia Alienígena,3,335.96,1007.88,Nova Pereira,Norte
+922,2025-10-09,Geleia de Meteorito (200g),Comidas Exóticas,4,30.84,123.36,Luna Takahashi,Nordeste
+923,2025-02-06,Extrato de Pulsar,Poções Nebulares,10,39.37,393.7,Luna Takahashi,Norte
+924,2025-01-15,Scanner de DNA Cósmico,Tecnologia Alienígena,8,746.93,5975.44,Cosmo Barbosa,Sudeste
+925,2025-07-20,Topázio Solar,Cristais Estelares,1,72.12,72.12,Orion Figueiredo,Norte
+926,2025-06-20,Mel de Abelhas de Andrômeda,Comidas Exóticas,10,54.18,541.8,Orion Figueiredo,Norte
+927,2025-12-24,Topázio Solar,Cristais Estelares,10,72.64,726.4,Cosmo Barbosa,Sudeste
+928,2025-04-25,Carta Astral Holográfica,Mapas Astrais,8,223.51,1788.08,Orion Figueiredo,Norte
+929,2025-12-07,Relógio de Dobra Temporal,Tecnologia Alienígena,7,879.65,6157.55,Luna Takahashi,Nordeste
+930,2025-02-27,Guia das 88 Constelações,Mapas Astrais,1,43.1,43.1,Luna Takahashi,Centro-Oeste
+931,2025-11-06,Atlas das Constelações Ocultas,Mapas Astrais,5,137.41,687.05,Nova Pereira,Sul
+932,2025-02-24,Geleia de Meteorito (200g),Comidas Exóticas,7,32.07,224.49,Luna Takahashi,Norte
+933,2025-10-30,Obsidiana do Buraco Negro,Cristais Estelares,9,203.73,1833.57,Cosmo Barbosa,Sul
+934,2025-09-04,Chá de Flores de Saturno,Comidas Exóticas,9,21.91,197.19,Cosmo Barbosa,Sudeste
+935,2025-08-11,Óculos de Visão Infraestelar,Tecnologia Alienígena,10,343.97,3439.7,Nova Pereira,Nordeste
+936,2025-02-09,Chá de Flores de Saturno,Comidas Exóticas,3,23.61,70.83,Astro Mendes,Norte
+937,2025-06-16,Mapa da Via Láctea Personalizado,Mapas Astrais,10,62.26,622.6,Nova Pereira,Sudeste
+938,2025-02-05,Atlas das Constelações Ocultas,Mapas Astrais,5,141.05,705.25,Nova Pereira,Sudeste
+939,2025-12-05,Mel de Abelhas de Andrômeda,Comidas Exóticas,6,55.3,331.8,Zara Kowalski,Sudeste
+940,2025-11-22,Elixir do Vácuo Cósmico,Poções Nebulares,10,73.27,732.7,Zara Kowalski,Sul
+941,2025-11-12,Soro de Buraco de Minhoca,Poções Nebulares,9,111.3,1001.7,Nova Pereira,Centro-Oeste
+942,2025-12-14,Elixir do Vácuo Cósmico,Poções Nebulares,6,67.16,402.96,Luna Takahashi,Centro-Oeste
+943,2025-09-19,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,10,437.47,4374.7,Cosmo Barbosa,Sul
+944,2025-01-28,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,6,499.07,2994.42,Zara Kowalski,Norte
+945,2025-05-01,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,5,496.62,2483.1,Cosmo Barbosa,Norte
+946,2025-08-11,Carta Astral Holográfica,Mapas Astrais,7,221.39,1549.73,Nova Pereira,Sul
+947,2025-07-16,Soro de Buraco de Minhoca,Poções Nebulares,3,109.56,328.68,Luna Takahashi,Centro-Oeste
+948,2025-02-06,Extrato de Pulsar,Poções Nebulares,3,38.71,116.13,Astro Mendes,Sudeste
+949,2025-03-11,Soro de Buraco de Minhoca,Poções Nebulares,7,122.78,859.46,Zara Kowalski,Sul
+950,2025-11-16,Guia das 88 Constelações,Mapas Astrais,10,48.92,489.2,Orion Figueiredo,Centro-Oeste
+951,2025-07-16,Mel de Abelhas de Andrômeda,Comidas Exóticas,9,57.94,521.46,Luna Takahashi,Sul
+952,2025-09-13,Soro de Buraco de Minhoca,Poções Nebulares,10,106.52,1065.2,Astro Mendes,Sul
+953,2025-10-23,Biscoitos de Poeira Estelar,Comidas Exóticas,7,20.58,144.06,Luna Takahashi,Sudeste
+954,2025-02-27,Rubi de Supernova,Cristais Estelares,8,316.61,2532.88,Nova Pereira,Centro-Oeste
+955,2025-05-24,Ametista das Nebulosas,Cristais Estelares,9,164.52,1480.68,Cosmo Barbosa,Norte
+956,2025-08-30,Rubi de Supernova,Cristais Estelares,10,288.88,2888.8,Astro Mendes,Sudeste
+957,2025-06-25,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,5,39.49,197.45,Nova Pereira,Sudeste
+958,2025-10-21,Guia das 88 Constelações,Mapas Astrais,9,48.76,438.84,Astro Mendes,Nordeste
+959,2025-01-19,Carta Astral Holográfica,Mapas Astrais,5,217.55,1087.75,Astro Mendes,Norte
+960,2025-08-31,Scanner de DNA Cósmico,Tecnologia Alienígena,5,748.19,3740.95,Nova Pereira,Sul
+961,2025-11-16,Geleia de Meteorito (200g),Comidas Exóticas,5,32.03,160.15,Zara Kowalski,Nordeste
+962,2025-05-23,Mapa da Via Láctea Personalizado,Mapas Astrais,3,61.45,184.35,Luna Takahashi,Sul
+963,2025-01-08,Biscoitos de Poeira Estelar,Comidas Exóticas,5,20.39,101.95,Astro Mendes,Sudeste
+964,2025-12-04,Chá de Flores de Saturno,Comidas Exóticas,10,23.87,238.7,Cosmo Barbosa,Nordeste
+965,2025-09-28,Extrato de Pulsar,Poções Nebulares,4,40.81,163.24,Zara Kowalski,Nordeste
+966,2025-03-20,Ametista das Nebulosas,Cristais Estelares,10,163.4,1634.0,Cosmo Barbosa,Centro-Oeste
+967,2025-03-27,Atlas das Constelações Ocultas,Mapas Astrais,8,136.6,1092.8,Orion Figueiredo,Norte
+968,2025-03-01,Tradutor Telepático Zorgon X3,Tecnologia Alienígena,5,489.02,2445.1,Zara Kowalski,Sul
+969,2025-09-30,Guia das 88 Constelações,Mapas Astrais,8,44.68,357.44,Orion Figueiredo,Centro-Oeste
+970,2025-08-11,Guia das 88 Constelações,Mapas Astrais,5,43.63,218.15,Zara Kowalski,Nordeste
+971,2025-12-16,Guia das 88 Constelações,Mapas Astrais,6,49.13,294.78,Zara Kowalski,Sudeste
+972,2025-11-30,Biscoitos de Poeira Estelar,Comidas Exóticas,7,19.69,137.83,Luna Takahashi,Nordeste
+973,2025-10-27,Relógio de Dobra Temporal,Tecnologia Alienígena,2,889.37,1778.74,Cosmo Barbosa,Centro-Oeste
+974,2025-12-13,Essência de Quasar,Poções Nebulares,4,90.46,361.84,Astro Mendes,Sul
+975,2025-02-04,Scanner de DNA Cósmico,Tecnologia Alienígena,1,819.72,819.72,Zara Kowalski,Centro-Oeste
+976,2025-06-29,Rubi de Supernova,Cristais Estelares,2,315.74,631.48,Orion Figueiredo,Nordeste
+977,2025-02-17,Óculos de Visão Infraestelar,Tecnologia Alienígena,1,323.26,323.26,Zara Kowalski,Norte
+978,2025-03-03,Essência de Quasar,Poções Nebulares,2,92.95,185.9,Zara Kowalski,Norte
+979,2025-04-05,Soro de Buraco de Minhoca,Poções Nebulares,10,119.89,1198.9,Zara Kowalski,Sul
+980,2025-02-08,Relógio de Dobra Temporal,Tecnologia Alienígena,8,944.06,7552.48,Astro Mendes,Centro-Oeste
+981,2025-02-07,Mochila de Gravidade Zero,Tecnologia Alienígena,6,542.74,3256.44,Luna Takahashi,Sudeste
+982,2025-05-13,Guia das 88 Constelações,Mapas Astrais,6,49.36,296.16,Luna Takahashi,Sul
+983,2025-04-13,Mapa da Via Láctea Personalizado,Mapas Astrais,8,65.71,525.68,Nova Pereira,Centro-Oeste
+984,2025-08-09,Soro de Buraco de Minhoca,Poções Nebulares,2,108.82,217.64,Orion Figueiredo,Norte
+985,2025-02-07,Topázio Solar,Cristais Estelares,5,72.32,361.6,Zara Kowalski,Norte
+986,2025-03-18,Mochila de Gravidade Zero,Tecnologia Alienígena,1,595.38,595.38,Astro Mendes,Sudeste
+987,2025-06-18,Topázio Solar,Cristais Estelares,5,72.86,364.3,Cosmo Barbosa,Norte
+988,2025-07-26,Rubi de Supernova,Cristais Estelares,8,306.41,2451.28,Astro Mendes,Sudeste
+989,2025-12-19,Chá de Flores de Saturno,Comidas Exóticas,1,22.67,22.67,Cosmo Barbosa,Sudeste
+990,2025-06-05,Especiarias da Nebulosa do Caranguejo,Comidas Exóticas,6,37.9,227.4,Cosmo Barbosa,Sudeste
+991,2025-06-24,Obsidiana do Buraco Negro,Cristais Estelares,9,215.49,1939.41,Zara Kowalski,Centro-Oeste
+992,2025-07-16,Óculos de Visão Infraestelar,Tecnologia Alienígena,3,350.25,1050.75,Astro Mendes,Sul
+993,2025-07-03,Mochila de Gravidade Zero,Tecnologia Alienígena,2,573.48,1146.96,Cosmo Barbosa,Sudeste
+994,2025-01-13,Atlas das Constelações Ocultas,Mapas Astrais,3,123.24,369.72,Astro Mendes,Norte
+995,2025-10-04,Soro de Buraco de Minhoca,Poções Nebulares,7,107.46,752.22,Astro Mendes,Nordeste
+996,2025-01-09,Mapa do Universo Observável,Mapas Astrais,8,383.14,3065.12,Zara Kowalski,Nordeste
+997,2025-04-19,Obsidiana do Buraco Negro,Cristais Estelares,1,202.06,202.06,Astro Mendes,Norte
+998,2025-04-30,Mapa do Universo Observável,Mapas Astrais,3,371.3,1113.9,Zara Kowalski,Sudeste
+999,2025-11-13,Soro de Buraco de Minhoca,Poções Nebulares,1,114.32,114.32,Zara Kowalski,Sul
+1000,2025-06-07,Poção de Antimatéria (50ml),Poções Nebulares,3,47.02,141.06,Zara Kowalski,Centro-Oeste

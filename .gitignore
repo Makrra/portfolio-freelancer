@@ -1,0 +1,21 @@
+# Credenciais — NUNCA subir
+desafio2/config.py
+
+# Configurações internas do editor
+.claude/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+
+# Ambientes virtuais
+venv/
+.env/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
